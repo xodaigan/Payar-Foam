@@ -1,0 +1,2129 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آی‌سی‌اف پایار لرستان | قالب عایق ماندگار پایار</title>
+  <meta name="description" content="وب‌سایت رسمی آی‌سی‌اف پایار لرستان - تولیدکننده قالب عایق ماندگار (ICF) و یونولیت سقفی در کوهدشت لرستان. شامل محاسبه‌گر متره، کنترل مقدماتی سازه (مبحث ۹، ۱۹ و استاندارد ۲۸۰۰) و پنل مدیریت محتوا." />
+
+  <!-- Google Fonts: Vazirmatn -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Vazirmatn', 'Tahoma', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: 'var(--brand-primary)',
+              light: 'var(--brand-accent)',
+              dark: '#0A5C38',
+            },
+            slateDark: '#0F172A',
+            slateMid: '#1E293B',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --brand-primary: #0E7A4B;
+      --brand-accent: #16A365;
+      --brand-soft: #ECFDF5;
+      --brand-border: #A7F3D0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+
+    .brand-bg { background-color: var(--brand-primary); }
+    .brand-bg-hover:hover { background-color: var(--brand-accent); }
+    .brand-text { color: var(--brand-primary); }
+    .brand-accent-text { color: var(--brand-accent); }
+    .brand-border { border-color: var(--brand-primary); }
+    .brand-soft-bg { background-color: rgba(14, 122, 75, 0.08); }
+    .brand-ring:focus { outline: none; box-shadow: 0 0 0 3px rgba(14, 122, 75, 0.25); }
+
+    .hero-pattern {
+      background-color: #0F172A;
+      background-image:
+        radial-gradient(circle at 15% 25%, rgba(14, 122, 75, 0.32) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(22, 163, 101, 0.22) 0%, transparent 45%),
+        linear-gradient(to left, rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #F1F5F9; }
+    ::-webkit-scrollbar-thumb { background: #94A3B8; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #64748B; }
+
+    /* Print Styles for Engineering Report */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #calculators, #calculators * {
+        visibility: visible;
+      }
+      #calculators {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        background: white !important;
+        padding: 16px !important;
+        margin: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-card {
+        border: 1px solid #CBD5E1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+    }
+
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="antialiased text-slate-900">
+
+  <!-- Embedded Default Site Data (Updated dynamically when exporting index.html from CMS) -->
+  <script id="embedded-site-data" type="application/json">
+  {
+    "settings": {
+      "brandName": "آی‌سی‌اف پایار لرستان",
+      "brandSub": "قالب عایق ماندگار پایار",
+      "slogan": "سازه‌های مقاوم، عایق و سریع؛ مطابق با مقررات ملی ساختمان ایران",
+      "heroTitle": "نسل نوین ساخت‌وساز مقاوم و عایق با قالب عایق ماندگار پایار",
+      "heroDesc": "تولیدکننده تخصصی بلوک‌های ICF پایار و یونولیت سقفی استاندارد در کوهدشت لرستان. ترکیبی بی‌نظیر از هسته بتنی مسلح یکپارچه، عایق حرارتی و صوتی دوطرفه پلی‌استایرن و سرعت اجرای بالا.",
+      "address": "استان لرستان، کوهدشت، ناحیه صنعتی خوشناموند",
+      "phone": "09163673296",
+      "telegram": "payar_icf",
+      "primaryColor": "#0E7A4B",
+      "accentColor": "#16A365",
+      "adminPin": "1234",
+      "googleScriptUrl": ""
+    },
+    "specs": {
+      "lengthCm": 120,
+      "heightCm": 30,
+      "areaM2": 0.36,
+      "epsThickCm": 5,
+      "coreOptions": [15, 20],
+      "tiesTotal": 11,
+      "tiesTop": 6,
+      "tiesBottom": 5,
+      "tieSpacingCm": 20
+    },
+    "rates": {
+      "blockPrice": 650000,
+      "concretePriceM3": 2400000,
+      "rebarPriceKg": 35000,
+      "laborPriceM2": 480000,
+      "wastePercentDefault": 5
+    },
+    "products": [
+      {
+        "id": "p1",
+        "name": "قالب عایق ماندگار پایار (هسته ۱۵ سانتی‌متر)",
+        "category": "دیوار باربر و غیرباربر",
+        "coreCm": 15,
+        "totalWallCm": 25,
+        "priceText": "برآورد پایه: ۶۵۰٬۰۰۰ تومان / قالب",
+        "desc": "مناسب دیوارهای داخلی، پیرامونی ساختمان‌های مسکونی و ویلایی با ضخامت تمام‌شده خام ۲۵ سانتی‌متر، دو پنل پلی‌استایرن ۵ سانتی‌متری و ۱۱ رابط پلیمری تقویت‌شده.",
+        "features": ["ابعاد: ۱۲۰ × ۳۰ سانتی‌متر", "مساحت پوشش: ۰.۳۶ مترمربع", "ضخامت هسته بتنی: ۱۵ سانتی‌متر", "۱۱ رابط پلیمری (۶ بالا، ۵ پایین)"]
+      },
+      {
+        "id": "p2",
+        "name": "قالب عایق ماندگار پایار (هسته ۲۰ سانتی‌متر)",
+        "category": "دیوار برشی و سازه‌ای",
+        "coreCm": 20,
+        "totalWallCm": 30,
+        "priceText": "استعلام قیمت روز کارخانه",
+        "desc": "مناسب دیوارهای برشی، ساختمان‌های چندطبقه، دیوارهای حائل و مناطق با خطر لرزه‌خیزی بالا با هسته بتنی یکپارچه ۲۰ سانتی‌متری و عایق‌کاری حرارتی و صوتی کامل.",
+        "features": ["ابعاد: ۱۲۰ × ۳۰ سانتی‌متر", "مساحت پوشش: ۰.۳۶ مترمربع", "ضخامت هسته بتنی: ۲۰ سانتی‌متر", "مقاومت برشی و محوری بالا"]
+      },
+      {
+        "id": "p3",
+        "name": "یونولیت سقفی پایار لرستان",
+        "category": "سقف تیرچه و بلوک",
+        "coreCm": 0,
+        "totalWallCm": 25,
+        "priceText": "تولید در ارتفاع ۲۰، ۲۵ و ۳۰ سانتی‌متر",
+        "desc": "بلوک‌های سقفی پلی‌استایرن منبسط‌شده (EPS) سبک، مقاوم و کندسوز مناسب اجرای سقف‌های تیرچه و بلوک مطابق با نشریه ۵۴۳ و استانداردهای ملی ساختمان.",
+        "features": ["کاهش چشمگیر بار مرده سقف", "عایق مناسب حرارت و صوت", "چگالی استاندارد و برش دقیق", "قابل سفارش برای آکس ۵۰ و ۷۰ سانتی‌متر"]
+      }
+    ],
+    "benefits": [
+      {
+        "id": "b1",
+        "icon": "shield",
+        "title": "مقاومت بالا در برابر زلزله",
+        "desc": "ایجاد دیوارهای بتنی مسلح یکپارچه و پیوسته با هسته ۱۵ یا ۲۰ سانتی‌متری، عملکرد لرزه‌ای و شکل‌پذیری بسیار مناسبی در برابر نیروهای جانبی ایجاد می‌کند."
+      },
+      {
+        "id": "b2",
+        "icon": "thermo",
+        "title": "عایق حرارتی و صوتی دوطرفه",
+        "desc": "قرارگیری مجموع ۱۰ سانتی‌متر پلی‌استایرن (۵ سانتی‌متر در هر طرف دیوار) موجب حذف پل‌های حرارتی، کاهش افت صوت و تطابق مطلوب با مبحث ۱۹ مقررات ملی ساختمان می‌شود."
+      },
+      {
+        "id": "b3",
+        "icon": "bolt",
+        "title": "سرعت و دقت اجرای بالا",
+        "desc": "قالب‌بندی، آرماتوربندی و عایق‌کاری دیوار در یک مرحله انجام می‌شود که زمان اجرای سفت‌کاری را نسبت به روش‌های سنتی به‌شکل محسوسی کاهش می‌دهد."
+      },
+      {
+        "id": "b4",
+        "icon": "energy",
+        "title": "کاهش هزینه‌های انرژی در بهره‌برداری",
+        "desc": "جلوگیری از اتلاف گرما در زمستان و سرما در تابستان باعث کاهش مصرف گاز و برق و استهلاک کمتر سیستم‌های گرمایشی و سرمایشی در طول عمر ساختمان می‌گردد."
+      },
+      {
+        "id": "b5",
+        "icon": "flame",
+        "title": "مقاومت در برابر آتش و رطوبت",
+        "desc": "استفاده از پلی‌استایرن کندسوز و پوشش بتنی/اندود محافظ داخلی و خارجی، در کنار عدم جذب رطوبت توسط هسته عایق، دوام سازه را افزایش می‌دهد."
+      },
+      {
+        "id": "b6",
+        "icon": "climate",
+        "title": "سازگاری با اقلیم‌های مختلف ایران",
+        "desc": "عملکرد حرارتی پایدار این سیستم در اقلیم‌های سرد کوهستانی، گرم و خشک و همچنین مناطق معتدل بسیار کارآمد و قابل اعتماد است."
+      }
+    ],
+    "history": [
+      {
+        "id": "h1",
+        "scope": "world",
+        "period": "اواخر دهه ۱۹۴۰ و ۱۹۵۰ میلادی",
+        "title": "شکل‌گیری ایده اولیه در اروپا",
+        "desc": "پس از جنگ جهانی دوم، نیاز به بازسازی سریع و مقاوم در اروپا (به‌ویژه در سوئیس و آلمان) زمینه‌ساز ابداع قالب‌های بلوکی ترکیبی از تراشه‌های چوب و سیمان به‌عنوان نسل نخست قالب‌های ماندگار شد."
+      },
+      {
+        "id": "h2",
+        "scope": "world",
+        "period": "دهه‌های ۱۹۶۰ تا ۱۹۹۰ میلادی",
+        "title": "توسعه قالب‌های پلی‌استایرن و ورود به آمریکای شمالی",
+        "desc": "با پیشرفت صنایع پلیمر، فوم پلی‌استایرن منبسط‌شده (EPS) جایگزین لایه‌های قدیمی شد و این سیستم با سرعت به کانادا و ایالات متحده راه یافت و استانداردهای طراحی آن تدوین گردید."
+      },
+      {
+        "id": "h3",
+        "scope": "world",
+        "period": "دهه ۲۰۰۰ تا امروز",
+        "title": "استانداردسازی صنعتی و ساخت‌وساز سبز",
+        "desc": "قالب‌های عایق ماندگار مدرن با رابط‌های پلیمری مقاوم، دقت ابعادی بالا و تاییدیه‌های بین‌المللی به‌عنوان یکی از روش‌های شاخص در ساختمان‌های کم‌مصرف و مقاوم در برابر حوادث طبیعی شناخته می‌شوند."
+      },
+      {
+        "id": "h4",
+        "scope": "iran",
+        "period": "معرفی اولیه در کشور",
+        "title": "ورود فناوری ICF به صنعت ساختمان ایران",
+        "desc": "به‌منظور صنعتی‌سازی ساختمان، افزایش سرعت ساخت و ارتقای مقاومت لرزه‌ای در برابر زلزله‌های کشور، سیستم قالب عایق ماندگار (ICF) توسط شرکت‌های مهندسی به بازار ساختمان ایران معرفی شد."
+      },
+      {
+        "id": "h5",
+        "scope": "iran",
+        "period": "تدوین ضوابط ملی",
+        "title": "بررسی و انطباق با مقررات ملی ساختمان ایران",
+        "desc": "مرکز تحقیقات راه، مسکن و شهرسازی (BHRC) ضوابط و معیارهای ارزیابی این سیستم را تدوین کرد تا طراحی و اجرای آن مطابق با مبحث ۹ (ساختمان‌های بتن‌آرمه)، استاندارد ۲۸۰۰ (طراحی لرزه‌ای) و مبحث ۱۹ (صرفه‌جویی در مصرف انرژی) انجام گیرد."
+      },
+      {
+        "id": "h6",
+        "scope": "iran",
+        "period": "توسعه تولید منطقه‌ای",
+        "title": "راه‌اندازی تولید قالب عایق ماندگار پایار در کوهدشت لرستان",
+        "desc": "با هدف تامین نیاز سازندگان، مهندسان و پروژه‌های مسکونی در استان لرستان و غرب کشور، خط تولید قالب عایق ماندگار (ICF) و یونولیت سقفی پایار در ناحیه صنعتی خوشناموند کوهدشت فعال شد."
+      }
+    ],
+    "articles": [
+      {
+        "id": "a1",
+        "category": "آموزش مهندسی",
+        "date": "۱۴۰۵/۱۰/۰۱",
+        "title": "اصول آرماتوربندی و بتن‌ریزی استاندارد در دیوارهای ICF",
+        "summary": "آشنایی با نکات اجرایی کلیدی در چیدمان میلگردهای افقی و قائم، کنترل شاقول بودن قالب‌ها و ویبره مناسب برای جلوگیری از کرمو شدن بتن.",
+        "content": "در اجرای دیوارهای قالب عایق ماندگار (ICF)، یکی از مهم‌ترین مراحل، آرماتوربندی دقیق روی رابط‌های پلیمری و کنترل هم‌راستایی دیوارها پیش از بتن‌ریزی است.\n\n۱. قبل از شروع، سطح فونداسیون کاملاً تراز شود و آرماتورهای انتظار طبق نقشه سازه در موقعیت هسته بتنی قرار گیرند.\n۲. بتن‌ریزی بهتر است در لایه‌های متوالی حدود ۳۰ تا ۵۰ سانتی‌متر و به‌صورت دورانی در کل محیط سازه انجام شود تا فشار هیدرواستاتیکی کنترل گردد.\n۳. روانی مناسب بتن و استفاده از ویبره دستی یا شیلنگی سبک باعث پر شدن کامل هسته بتنی بدون آسیب به پنل‌های پلی‌استایرن می‌شود.\n۴. پس از گیرش اولیه بتن، تراز و شاقول بودن بازشوها و دیوارها دوباره بررسی شده و آماده نازک‌کاری با پلاستر یا اندود مناسب می‌گردد.",
+        "image": ""
+      },
+      {
+        "id": "a2",
+        "category": "مقررات ملی ساختمان",
+        "date": "۱۴۰۵/۱۰/۰۵",
+        "title": "چگونه دیوار ICF به تحقق الزامات مبحث ۱۹ کمک می‌کند؟",
+        "summary": "بررسی تاثیر دو لایه عایق پلی‌استایرن ۵ سانتی‌متری در کاهش ضریب انتقال حرارتی (U-Value) و جلوگیری از هدررفت انرژی در ساختمان‌ها.",
+        "content": "مبحث ۱۹ مقررات ملی ساختمان بر بهینه‌سازی مصرف انرژی و کاهش ضریب انتقال حرارتی جداره‌های خارجی ساختمان تاکید دارد.\n\nدر دیوارهای سنتی معمولاً وجود پل‌های حرارتی در محل ستون‌ها و تیرها باعث افت شدید راندمان عایق‌کاری می‌شود. در سیستم ICF پایار، دو پنل پلی‌استایرن پیوسته با ضخامت هرکدام ۵ سانتی‌متر (مجموع ۱۰ سانتی‌متر) در دو سمت هسته بتنی قرار دارند و از اتلاف حرارتی در سطح دیوار به‌خوبی جلوگیری می‌کنند.\n\nاستفاده از این سیستم علاوه بر کاهش هزینه‌های گرمایش و سرمایش، آسایش حرارتی و صوتی قابل‌توجهی برای ساکنان فراهم می‌آورد.",
+        "image": ""
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "title": "ویلای مسکونی دوطبقه - منطقه کوهدشت",
+        "category": "مسکونی و ویلایی",
+        "location": "لرستان، کوهدشت",
+        "area": "۲۴۰ مترمربع",
+        "desc": "اجرای کامل دیوارهای پیرامونی و داخلی با قالب عایق ماندگار پایار (هسته ۱۵ سانتی‌متر) و سقف تیرچه و بلوک با یونولیت سقفی پایار.",
+        "image": ""
+      },
+      {
+        "id": "pr2",
+        "title": "ساختمان کارگاهی و اداری - ناحیه صنعتی خوشناموند",
+        "category": "صنعتی و اداری",
+        "location": "کوهدشت، ناحیه صنعتی خوشناموند",
+        "area": "۳۸۰ مترمربع",
+        "desc": "استفاده از هسته بتنی ۲۰ سانتی‌متری برای دیوارهای برشی و عایق‌کاری دوطرفه جهت کاهش هزینه‌های انرژی در فصول سرد و گرم.",
+        "image": ""
+      }
+    ],
+    "faqs": [
+      {
+        "id": "f1",
+        "q": "آیا سیستم آی‌سی‌اف پایار برای مناطق سردسیر و گرمسیر مناسب است؟",
+        "a": "بله؛ به دلیل وجود دو لایه عایق پلی‌استایرن ۵ سانتی‌متری در دو طرف هسته بتنی، انتقال حرارت و صوت به‌شدت کاهش می‌یابد و این سیستم برای اقلیم‌های سرد، معتدل و گرم و خشک ایران بسیار کارآمد است."
+      },
+      {
+        "id": "f2",
+        "q": "تفاوت هسته بتنی ۱۵ و ۲۰ سانتی‌متری در چیست؟",
+        "a": "هسته ۱۵ سانتی‌متری (ضخامت خام دیوار ۲۵ سانتی‌متر) معمولاً برای ساختمان‌های ویلایی، مسکونی کم‌طبقه و دیوارهای غیرباربر یا باربر سبک کاربرد دارد. هسته ۲۰ سانتی‌متری (ضخامت خام دیوار ۳۰ سانتی‌متر) برای دیوارهای برشی، باربر سنگین‌تر و سازه‌هایی با نیاز مقاومت لرزه‌ای بالاتر انتخاب می‌شود. انتخاب نهایی بر عهده مهندس محاسب است."
+      },
+      {
+        "id": "f3",
+        "q": "آیا می‌توان بدون محاسبات نظام مهندسی از قالب ICF استفاده کرد؟",
+        "a": "خیر؛ ابزارهای محاسباتی داخل سایت صرفاً برای برآورد اولیه متره، هزینه و کنترل مقدماتی طراحی شده‌اند. طراحی سازه، ضخامت هسته بتنی، آرماتوربندی و تایید نهایی باید حتماً توسط مهندس محاسب دارای پروانه اشتغال انجام شود."
+      },
+      {
+        "id": "f4",
+        "q": "نحوه سفارش و ارسال محصولات پایار لرستان چگونه است؟",
+        "a": "می‌توانید از طریق فرم تماس سایت، شماره 09163673296 یا کانال تلگرام @payar_icf سفارش و برآورد متراژ خود را ثبت کنید تا مشاوره فنی و زمان‌بندی ارسال از کارخانه کوهدشت (ناحیه صنعتی خوشناموند) هماهنگ شود."
+      }
+    ],
+    "inquiries": []
+  }
+  </script>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-5 z-[100] hidden max-w-sm rounded-xl bg-slate-900 text-white px-4 py-3 shadow-2xl border border-slate-700 text-sm flex items-center gap-2 transition-all">
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+    <span id="toast-msg">پیام</span>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-md text-white border-b border-slate-800 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo & Brand -->
+        <a href="#hero" class="flex items-center gap-3 shrink-0">
+          <div class="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center shadow-inner">
+            <!-- Isometric Green SVG Logo -->
+            <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="لوگوی پایار آی‌سی‌اف">
+              <polygon points="32,6 56,20 32,34 8,20" fill="#16A365"/>
+              <polygon points="8,20 32,34 32,58 8,44" fill="#0E7A4B"/>
+              <polygon points="56,20 32,34 32,58 56,44" fill="#0A5C38"/>
+              <polygon points="32,12 48,21 32,30 16,21" fill="#ECFDF5" fill-opacity="0.25"/>
+              <path d="M22 25L32 31L42 25" stroke="#ECFDF5" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M32 31V49" stroke="#ECFDF5" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="font-extrabold text-sm sm:text-base md:text-lg leading-tight" data-bind="brandName">آی‌سی‌اف پایار لرستان</div>
+            <div class="text-[11px] sm:text-xs text-emerald-300 font-medium" data-bind="brandSub">قالب عایق ماندگار پایار</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-200">
+          <a href="#specs" class="hover:text-emerald-400 transition">مشخصات و محصولات</a>
+          <a href="#benefits" class="hover:text-emerald-400 transition">مزایا</a>
+          <a href="#history" class="hover:text-emerald-400 transition">تاریخچه</a>
+          <a href="#calculators" class="hover:text-emerald-400 transition">محاسبات سازه و متره</a>
+          <a href="#articles" class="hover:text-emerald-400 transition">مقالات و پروژه‌ها</a>
+          <a href="#contact" class="hover:text-emerald-400 transition">تماس</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2">
+          <button id="open-cms-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2 transition shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            <span class="hidden sm:inline">ورود به پنل مدیریت</span>
+            <span class="sm:hidden">مدیریت</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200" aria-label="منو">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="lg:hidden hidden pb-4 border-t border-slate-800 mt-2 pt-3">
+        <div class="grid grid-cols-2 gap-2 text-sm">
+          <a href="#specs" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">مشخصات و محصولات</a>
+          <a href="#benefits" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">مزایای ICF</a>
+          <a href="#history" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">تاریخچه جهان و ایران</a>
+          <a href="#calculators" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">محاسبات سازه و متره</a>
+          <a href="#articles" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">مقالات و اخبار</a>
+          <a href="#projects" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">پروژه‌ها</a>
+          <a href="#faq" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">سوالات متداول</a>
+          <a href="#contact" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-800/70 hover:bg-slate-800">تماس و سفارش</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-pattern text-white py-14 sm:py-20 lg:py-24 relative overflow-hidden no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 rounded-full bg-emerald-500/15 border border-emerald-400/30 px-4 py-1.5 text-xs sm:text-sm text-emerald-300 font-medium">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span data-bind="slogan">سازه‌های مقاوم، عایق و سریع؛ مطابق با مقررات ملی ساختمان ایران</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black leading-tight text-white" data-bind="heroTitle">
+              نسل نوین ساخت‌وساز مقاوم و عایق با قالب عایق ماندگار پایار
+            </h1>
+
+            <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl" data-bind="heroDesc">
+              تولیدکننده تخصصی بلوک‌های ICF پایار و یونولیت سقفی استاندارد در کوهدشت لرستان. ترکیبی بی‌نظیر از هسته بتنی مسلح یکپارچه، عایق حرارتی و صوتی دوطرفه پلی‌استایرن و سرعت اجرای بالا.
+            </p>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="#calculators" class="inline-flex items-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 text-sm sm:text-base transition shadow-lg shadow-emerald-900/40">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                شروع محاسبات و متره
+              </a>
+              <a id="hero-phone-link" href="tel:09163673296" class="inline-flex items-center gap-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-5 py-3.5 text-sm sm:text-base transition">
+                <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                تماس مستقیم
+              </a>
+              <a id="hero-tg-link" href="https://t.me/payar_icf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl bg-sky-600/20 hover:bg-sky-600/30 border border-sky-400/30 text-sky-200 font-semibold px-5 py-3.5 text-sm sm:text-base transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295l.213-3.053 5.56-5.023c.242-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.828.94z"/></svg>
+                کانال تلگرام
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Emblem & Quick Stats -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-6 flex items-center gap-4 shadow-xl">
+              <div class="w-16 h-16 shrink-0 rounded-2xl bg-slate-900 border border-emerald-500/30 flex items-center justify-center">
+                <svg viewBox="0 0 64 64" class="w-12 h-12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="32,6 56,20 32,34 8,20" fill="#16A365"/>
+                  <polygon points="8,20 32,34 32,58 8,44" fill="#0E7A4B"/>
+                  <polygon points="56,20 32,34 32,58 56,44" fill="#0A5C38"/>
+                  <path d="M20 24L32 31L44 24" stroke="#ECFDF5" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M32 31V50" stroke="#ECFDF5" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs text-emerald-300 font-semibold mb-1">کارخانه کوهدشت لرستان</div>
+                <div class="font-bold text-white text-base sm:text-lg" data-bind="brandName">آی‌سی‌اف پایار لرستان</div>
+                <div class="text-xs text-slate-300 mt-1" data-bind="address">استان لرستان، کوهدشت، ناحیه صنعتی خوشناموند</div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 sm:gap-4">
+              <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-4 text-center">
+                <div class="text-2xl sm:text-3xl font-black text-emerald-400 tabular-nums" id="hero-stat-area">0.36</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-1">مترمربع پوشش هر قالب</div>
+              </div>
+              <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-4 text-center">
+                <div class="text-2xl sm:text-3xl font-black text-emerald-400 tabular-nums" id="hero-stat-ties">11</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-1">رابط پلیمری مقاوم</div>
+              </div>
+              <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-4 text-center">
+                <div class="text-xl sm:text-2xl font-black text-white">۱۰ سانتی‌متر</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-1">مجموع عایق پلی‌استایرن</div>
+              </div>
+              <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-4 text-center">
+                <div class="text-xl sm:text-2xl font-black text-white">سریع و دقیق</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-1">اجرای یکپارچه دیوار</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TECHNICAL SPECS, INTERACTIVE SVG DIAGRAM & PRODUCTS -->
+    <section id="specs" class="py-14 sm:py-20 bg-white border-b border-slate-200 no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-3">مشخصات فنی مهندسی</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">دیاگرام تعاملی قالب عایق ماندگار پایار</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">با انتخاب ضخامت هسته بتنی (۱۵ یا ۲۰ سانتی‌متر)، ابعاد دیوار و دیاگرام مهندسی به‌صورت زنده به‌روزرسانی می‌شوند.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Interactive SVG Engineering Diagram -->
+          <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <div class="font-bold text-slate-800 text-sm sm:text-base">نمای مهندسی قالب و رابط‌های پلیمری</div>
+              <div class="inline-flex rounded-xl bg-white border border-slate-200 p-1 shadow-sm">
+                <button type="button" id="btn-core-15" class="core-toggle-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold brand-bg text-white transition">هسته ۱۵ سانتی‌متر</button>
+                <button type="button" id="btn-core-20" class="core-toggle-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition">هسته ۲۰ سانتی‌متر</button>
+              </div>
+            </div>
+
+            <div class="w-full overflow-x-auto bg-white rounded-xl border border-slate-200 p-3">
+              <svg id="icf-diagram-svg" viewBox="0 0 760 360" class="w-full h-auto min-w-[560px]" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background Grid -->
+                <defs>
+                  <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#F1F5F9" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="760" height="360" fill="url(#smallGrid)"/>
+
+                <!-- Title inside SVG -->
+                <text x="380" y="26" text-anchor="middle" fill="#0F172A" font-size="15" font-weight="800" font-family="Vazirmatn, Tahoma">نمای روبه‌رو و مقطع افقی قالب عایق ماندگار پایار (۱۲۰ × ۳۰ سانتی‌متر)</text>
+
+                <!-- Front Elevation (Length 120cm x Height 30cm) -->
+                <g transform="translate(80, 70)">
+                  <!-- Outer EPS Panel -->
+                  <rect x="0" y="0" width="420" height="120" rx="6" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+                  <!-- Concrete Core Hint Lines -->
+                  <rect x="0" y="14" width="420" height="92" fill="#CBD5E1" fill-opacity="0.35"/>
+
+                  <!-- 6 Top Polymer Ties (spacing ~20cm -> 70px on 420px scale) -->
+                  <g id="ties-top-group">
+                    <rect x="26" y="18" width="16" height="32" rx="3" fill="#0E7A4B"/>
+                    <rect x="96" y="18" width="16" height="32" rx="3" fill="#0E7A4B"/>
+                    <rect x="166" y="18" width="16" height="32" rx="3" fill="#0E7A4B"/>
+                    <rect x="236" y="18" width="16" height="32" rx="3" fill="#0E7A4B"/>
+                    <rect x="306" y="18" width="16" height="32" rx="3" fill="#0E7A4B"/>
+                    <rect x="376" y="18" width="16" height="32" rx="3" fill="#0E7A4B"/>
+                  </g>
+
+                  <!-- 5 Bottom Polymer Ties (staggered) -->
+                  <g id="ties-bottom-group">
+                    <rect x="61" y="70" width="16" height="32" rx="3" fill="#16A365"/>
+                    <rect x="131" y="70" width="16" height="32" rx="3" fill="#16A365"/>
+                    <rect x="201" y="70" width="16" height="32" rx="3" fill="#16A365"/>
+                    <rect x="271" y="70" width="16" height="32" rx="3" fill="#16A365"/>
+                    <rect x="341" y="70" width="16" height="32" rx="3" fill="#16A365"/>
+                  </g>
+
+                  <!-- Length Dimension (120 cm) -->
+                  <line x1="0" y1="145" x2="420" y2="145" stroke="#0F172A" stroke-width="1.5"/>
+                  <line x1="0" y1="138" x2="0" y2="152" stroke="#0F172A" stroke-width="1.5"/>
+                  <line x1="420" y1="138" x2="420" y2="152" stroke="#0F172A" stroke-width="1.5"/>
+                  <text x="210" y="164" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700" font-family="Vazirmatn, Tahoma">طول قالب: ۱۲۰ سانتی‌متر</text>
+
+                  <!-- Spacing Dimension (20 cm) -->
+                  <line x1="34" y1="-12" x2="104" y2="-12" stroke="#0E7A4B" stroke-width="1.5"/>
+                  <line x1="34" y1="-18" x2="34" y2="-6" stroke="#0E7A4B" stroke-width="1.5"/>
+                  <line x1="104" y1="-18" x2="104" y2="-6" stroke="#0E7A4B" stroke-width="1.5"/>
+                  <text x="69" y="-20" text-anchor="middle" fill="#0E7A4B" font-size="11" font-weight="700" font-family="Vazirmatn, Tahoma">فاصله: ۲۰ cm</text>
+
+                  <!-- Height Dimension (30 cm) -->
+                  <line x1="-22" y1="0" x2="-22" y2="120" stroke="#0F172A" stroke-width="1.5"/>
+                  <line x1="-28" y1="0" x2="-16" y2="0" stroke="#0F172A" stroke-width="1.5"/>
+                  <line x1="-28" y1="120" x2="-16" y2="120" stroke="#0F172A" stroke-width="1.5"/>
+                  <text x="-36" y="64" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700" transform="rotate(-90 -36 64)" font-family="Vazirmatn, Tahoma">ارتفاع: ۳۰ cm</text>
+                </g>
+
+                <!-- Cross Section View (Dynamic Core 15 or 20 cm) -->
+                <g transform="translate(555, 70)">
+                  <text x="72" y="-16" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="800" font-family="Vazirmatn, Tahoma">مقطع عرضی دیوار</text>
+                  <!-- Left EPS (5cm) -->
+                  <rect id="svg-eps-left" x="12" y="0" width="28" height="120" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+                  <!-- Concrete Core (Dynamic) -->
+                  <rect id="svg-core-rect" x="40" y="0" width="64" height="120" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
+                  <!-- Right EPS (5cm) -->
+                  <rect id="svg-eps-right" x="104" y="0" width="28" height="120" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+                  <!-- Polymer Tie Connecting both EPS -->
+                  <rect id="svg-tie-bar-1" x="18" y="34" width="108" height="8" rx="2" fill="#0E7A4B"/>
+                  <rect id="svg-tie-bar-2" x="18" y="78" width="108" height="8" rx="2" fill="#16A365"/>
+
+                  <!-- Core Label -->
+                  <text id="svg-core-label" x="72" y="64" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800" font-family="Vazirmatn, Tahoma">بتن ۱۵</text>
+
+                  <!-- Total Thickness Dimension -->
+                  <line id="svg-total-line" x1="12" y1="145" x2="132" y2="145" stroke="#0F172A" stroke-width="1.5"/>
+                  <text id="svg-total-label" x="72" y="164" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700" font-family="Vazirmatn, Tahoma">ضخامت خام: ۲۵ cm</text>
+                  <text x="72" y="182" text-anchor="middle" fill="#475569" font-size="10.5" font-family="Vazirmatn, Tahoma">(۵ + هسته + ۵ سانتی‌متر)</text>
+                </g>
+
+                <!-- Legend -->
+                <g transform="translate(80, 290)">
+                  <rect x="0" y="0" width="600" height="46" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+                  <rect x="20" y="15" width="16" height="16" rx="3" fill="#0E7A4B"/>
+                  <text x="44" y="28" fill="#1E293B" font-size="12" font-weight="600" font-family="Vazirmatn, Tahoma">۶ رابط پلیمری ردیف بالا</text>
+
+                  <rect x="210" y="15" width="16" height="16" rx="3" fill="#16A365"/>
+                  <text x="234" y="28" fill="#1E293B" font-size="12" font-weight="600" font-family="Vazirmatn, Tahoma">۵ رابط پلیمری ردیف پایین</text>
+
+                  <rect x="405" y="15" width="16" height="16" rx="3" fill="#E2E8F0" stroke="#475569"/>
+                  <text x="429" y="28" fill="#1E293B" font-size="12" font-weight="600" font-family="Vazirmatn, Tahoma">پنل پلی‌استایرن ۵ سانتی‌متری</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Technical Specs Table -->
+          <div class="lg:col-span-5">
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+              <div class="bg-slate-900 text-white px-5 py-4 font-bold text-sm sm:text-base flex items-center justify-between">
+                <span>جدول مشخصات فنی قالب پایار</span>
+                <span id="spec-core-badge" class="text-xs bg-emerald-600 px-2.5 py-1 rounded-full">هسته ۱۵ سانتی‌متر</span>
+              </div>
+              <table class="w-full text-sm">
+                <tbody class="divide-y divide-slate-100">
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">طول هر قالب</td>
+                    <td class="px-5 py-3 font-bold text-slate-900 tabular-nums" id="spec-length">۱۲۰ سانتی‌متر</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">ارتفاع هر قالب</td>
+                    <td class="px-5 py-3 font-bold text-slate-900 tabular-nums" id="spec-height">۳۰ سانتی‌متر</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">مساحت پوشش هر قالب</td>
+                    <td class="px-5 py-3 font-bold brand-text tabular-nums" id="spec-area">۰.۳۶ مترمربع</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">ضخامت هر پنل عایق (EPS)</td>
+                    <td class="px-5 py-3 font-bold text-slate-900 tabular-nums" id="spec-eps">۵ سانتی‌متر (مجموع ۱۰ سانتی‌متر)</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">ضخامت هسته بتنی</td>
+                    <td class="px-5 py-3 font-bold text-slate-900 tabular-nums" id="spec-core">۱۵ سانتی‌متر</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">ضخامت خام تمام‌شده دیوار</td>
+                    <td class="px-5 py-3 font-bold text-slate-900 tabular-nums" id="spec-total">۲۵ سانتی‌متر</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">تعداد رابط پلیمری در هر قالب</td>
+                    <td class="px-5 py-3 font-bold text-slate-900 tabular-nums" id="spec-ties">۱۱ عدد (۶ بالا، ۵ پایین - فاصله ۲۰ سانتی‌متر)</td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3 text-slate-500">قیمت پایه (جهت برآورد اولیه)</td>
+                    <td class="px-5 py-3 font-bold brand-text tabular-nums" id="spec-price">۶۵۰٬۰۰۰ تومان</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="mt-14">
+          <div class="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">محصولات پایار لرستان</h3>
+              <p class="text-slate-500 text-sm mt-1">تمامی محصولات و مشخصات از طریق پنل مدیریت قابل ویرایش و افزودن هستند.</p>
+            </div>
+          </div>
+          <div id="products-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BENEFITS & COMPARISON -->
+    <section id="benefits" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200 no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-3">چرا قالب عایق ماندگار؟</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">مزایای کلیدی سیستم آی‌سی‌اف (ICF)</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">مجموعه‌ای از مزایای سازه‌ای، حرارتی و اجرایی برای ساختمان‌های مدرن، ایمن و کم‌مصرف.</p>
+        </div>
+
+        <div id="benefits-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14"></div>
+
+        <!-- Analytical Comparison Table -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <div class="px-6 py-4 bg-slate-900 text-white">
+            <h3 class="font-bold text-base sm:text-lg">مقایسه تحلیلی و تقریبی دیوار ICF با دیوارهای سنتی</h3>
+            <p class="text-xs text-slate-300 mt-0.5">مقایسه کلی و کیفی؛ مقادیر دقیق بسته به نقشه سازه، اقلیم و کیفیت اجرا متغیر است.</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-right min-w-[600px]">
+              <thead class="bg-slate-100 text-slate-700 font-bold">
+                <tr>
+                  <th class="px-5 py-3.5">شاخص ارزیابی</th>
+                  <th class="px-5 py-3.5 brand-text">قالب عایق ماندگار پایار (ICF)</th>
+                  <th class="px-5 py-3.5">دیوار آجری / بلوک سیمانی سنتی</th>
+                  <th class="px-5 py-3.5">بلوک هبلکس (AAC)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td class="px-5 py-3 font-semibold">عملکرد لرزه‌ای و یکپارچگی</td>
+                  <td class="px-5 py-3 font-bold text-emerald-700">بسیار خوب (بتن مسلح یکپارچه)</td>
+                  <td class="px-5 py-3">متوسط تا ضعیف (نیازمند وال‌پست دقیق)</td>
+                  <td class="px-5 py-3">متوسط (غیرباربر با اتصال مجزا)</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3 font-semibold">عایق حرارتی</td>
+                  <td class="px-5 py-3 font-bold text-emerald-700">بسیار بالا (۱۰ سانتی‌متر EPS پیوسته)</td>
+                  <td class="px-5 py-3">پایین (نیازمند عایق‌کاری اضافی)</td>
+                  <td class="px-5 py-3">خوب تا مناسب</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3 font-semibold">عایق صوتی</td>
+                  <td class="px-5 py-3 font-bold text-emerald-700">بسیار مناسب (لایه عایق + هسته بتن)</td>
+                  <td class="px-5 py-3">متوسط</td>
+                  <td class="px-5 py-3">مناسب</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3 font-semibold">سرعت اجرای دیوار</td>
+                  <td class="px-5 py-3 font-bold text-emerald-700">بالا (قالب‌بندی + عایق همزمان)</td>
+                  <td class="px-5 py-3">نسبتاً کند</td>
+                  <td class="px-5 py-3">مناسب</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3 font-semibold">تولید نخاله و پرت مصالح</td>
+                  <td class="px-5 py-3 font-bold text-emerald-700">بسیار کم</td>
+                  <td class="px-5 py-3">بالا</td>
+                  <td class="px-5 py-3">کم تا متوسط</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HISTORY TIMELINE (WORLD & IRAN) -->
+    <section id="history" class="py-14 sm:py-20 bg-white border-b border-slate-200 no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-8">
+          <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-3">پیشینه فنی و اجرایی</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">تاریخچه استفاده از ICF در جهان و ایران</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">از شکل‌گیری ایده اولیه در اروپای پس از جنگ تا بومی‌سازی و تولید در لرستان.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex justify-center mb-10">
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
+            <button type="button" data-hist-filter="all" class="hist-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold brand-bg text-white transition">همه موارد</button>
+            <button type="button" data-hist-filter="world" class="hist-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-white transition">تاریخچه جهان</button>
+            <button type="button" data-hist-filter="iran" class="hist-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-white transition">تاریخچه در ایران</button>
+          </div>
+        </div>
+
+        <div id="history-timeline" class="max-w-4xl mx-auto relative border-r-2 border-emerald-200 pr-6 sm:pr-8 space-y-6"></div>
+      </div>
+    </section>
+
+    <!-- 5. COMPREHENSIVE STRUCTURAL CALCULATORS & ESTIMATION -->
+    <section id="calculators" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div class="max-w-3xl">
+            <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-3 no-print">مقررات ملی ساختمان ایران</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">محاسبات سازه، متره و برآورد آی‌سی‌اف</h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2">ابزارهای تعاملی جهت برآورد اولیه مصالح، کنترل مقدماتی دیوار بر اساس مبحث ۹، استاندارد ۲۸۰۰ و مبحث ۱۹، و متره یونولیت سقفی (نشریه ۵۴۳).</p>
+          </div>
+          <button type="button" onclick="window.print()" class="no-print inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold px-4 py-2.5 transition shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            چاپ / ذخیره PDF گزارش محاسبات
+          </button>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex flex-wrap gap-2 mb-6 no-print">
+          <button type="button" data-calc-tab="est" class="calc-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold brand-bg text-white shadow-sm transition">
+            تب ۱: متره و برآورد هزینه دیوار ICF
+          </button>
+          <button type="button" data-calc-tab="struct" class="calc-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">
+            تب ۲: کنترل مقدماتی سازه (مبحث ۹، ۲۸۰۰ و ۱۹)
+          </button>
+          <button type="button" data-calc-tab="roof" class="calc-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">
+            تب ۳: متره یونولیت سقفی (نشریه ۵۴۳)
+          </button>
+        </div>
+
+        <!-- TAB 1: WALL ESTIMATION -->
+        <div id="calc-panel-est" class="calc-panel bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm print-card">
+          <div class="grid lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-4">
+              <h3 class="font-bold text-lg text-slate-900 border-b border-slate-100 pb-3">ورودی‌های متره دیوار ICF</h3>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">طول کل دیوارها (متر)</label>
+                  <input id="est-length" type="text" inputmode="decimal" value="40" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm brand-ring tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">ارتفاع دیوار (متر)</label>
+                  <input id="est-height" type="text" inputmode="decimal" value="3.0" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm brand-ring tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">مساحت بازشوها در و پنجره (m²)</label>
+                  <input id="est-openings" type="text" inputmode="decimal" value="12" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm brand-ring tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">ضخامت هسته بتنی</label>
+                  <select id="est-core" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm brand-ring bg-white">
+                    <option value="15">۱۵ سانتی‌متر (دیوار ۲۵ سانتی‌متر)</option>
+                    <option value="20">۲۰ سانتی‌متر (دیوار ۳۰ سانتی‌متر)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">درصد پرت مصالح (٪)</label>
+                  <input id="est-waste" type="text" inputmode="decimal" value="5" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm brand-ring tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">شبکه میلگرد دوطرفه (افقی/قائم)</label>
+                  <select id="est-rebar" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm brand-ring bg-white">
+                    <option value="10-20">Φ10 @ 20 cm</option>
+                    <option value="10-25">Φ10 @ 25 cm</option>
+                    <option value="12-20">Φ12 @ 20 cm</option>
+                    <option value="12-25">Φ12 @ 25 cm</option>
+                  </select>
+                </div>
+              </div>
+
+              <details class="bg-slate-50 rounded-xl border border-slate-200 p-3 no-print">
+                <summary class="text-xs font-bold text-slate-700 cursor-pointer">ویرایش سریع قیمت‌های واحد (تومان)</summary>
+                <div class="grid sm:grid-cols-2 gap-3 mt-3">
+                  <div>
+                    <label class="block text-[11px] text-slate-500 mb-1">قیمت هر قالب ICF</label>
+                    <input id="est-rate-block" type="text" inputmode="numeric" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs tabular-nums" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] text-slate-500 mb-1">قیمت هر مترمکعب بتن</label>
+                    <input id="est-rate-concrete" type="text" inputmode="numeric" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs tabular-nums" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] text-slate-500 mb-1">قیمت هر کیلوگرم میلگرد</label>
+                    <input id="est-rate-rebar" type="text" inputmode="numeric" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs tabular-nums" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] text-slate-500 mb-1">دستمزد اجرا (هر m²)</label>
+                    <input id="est-rate-labor" type="text" inputmode="numeric" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs tabular-nums" />
+                  </div>
+                </div>
+              </details>
+            </div>
+
+            <div class="lg:col-span-7 space-y-5">
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                  <div class="text-xs text-slate-500">مساحت خالص دیوار</div>
+                  <div class="text-xl font-black text-slate-900 tabular-nums mt-1" id="res-net-area">-</div>
+                </div>
+                <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5">
+                  <div class="text-xs text-emerald-700">تعداد قالب مورد نیاز</div>
+                  <div class="text-xl font-black brand-text tabular-nums mt-1" id="res-blocks">-</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                  <div class="text-xs text-slate-500">تعداد پنل پلی‌استایرن</div>
+                  <div class="text-xl font-black text-slate-900 tabular-nums mt-1" id="res-panels">-</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                  <div class="text-xs text-slate-500">تعداد رابط پلیمری</div>
+                  <div class="text-xl font-black text-slate-900 tabular-nums mt-1" id="res-ties">-</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                  <div class="text-xs text-slate-500">حجم بتن مصرفی</div>
+                  <div class="text-xl font-black text-slate-900 tabular-nums mt-1" id="res-concrete">-</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                  <div class="text-xs text-slate-500">وزن تقریبی میلگرد</div>
+                  <div class="text-xl font-black text-slate-900 tabular-nums mt-1" id="res-rebar">-</div>
+                </div>
+              </div>
+
+              <!-- Cost Breakdown Bar Chart -->
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <div class="font-bold text-sm text-slate-800">برآورد تفکیکی هزینه کل</div>
+                  <div class="text-lg font-black brand-text tabular-nums" id="res-total-cost">-</div>
+                </div>
+                <div id="cost-bars" class="space-y-3 text-xs"></div>
+              </div>
+
+              <div class="text-xs text-slate-500 bg-slate-50 rounded-xl p-3 border border-slate-200 leading-relaxed">
+                <strong>فرمول‌های استفاده‌شده:</strong> مساحت خالص = (طول × ارتفاع) − بازشوها | تعداد قالب = سقف[(مساحت خالص / ۰.۳۶) × (۱ + درصد پرت)] | حجم بتن = مساحت خالص × ضخامت هسته × (۱ + درصد پرت) | وزن تقریبی میلگرد شامل شبکه افقی و قائم + ۱۵٪ ضریب همپوشانی و خم.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: PRELIMINARY STRUCTURAL CHECK -->
+        <div id="calc-panel-struct" class="calc-panel hidden bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm print-card space-y-6">
+          <!-- Engineering Disclaimer -->
+          <div class="rounded-xl bg-amber-50 border border-amber-300 text-amber-900 p-4 text-xs sm:text-sm leading-relaxed flex gap-3 items-start">
+            <svg class="w-5 h-5 shrink-0 text-amber-600 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+            <div>
+              <strong>تذکر مهم مهندسی:</strong> این محاسبات صرفاً برای برآورد اولیه، مقایسه گزینه‌ها و آموزش است؛ طراحی و تایید نهایی سازه منوط به محاسبات و مهر مهندس محاسب دارای پروانه اشتغال نظام مهندسی ساختمان است.
+            </div>
+          </div>
+
+          <div class="grid lg:grid-cols-3 gap-6">
+            <!-- 2A: Axial Capacity (Mabhas 9) -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+              <h3 class="font-bold text-slate-900 text-sm sm:text-base border-b border-slate-200 pb-2">۱. کنترل محوری اسمی دیوار (مبحث ۹)</h3>
+              <div class="grid grid-cols-2 gap-3 text-xs">
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">مقاومت بتن f'c (MPa)</label>
+                  <input id="st-fc" type="text" inputmode="decimal" value="25" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">ضخامت هسته t_c (mm)</label>
+                  <select id="st-tc" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white">
+                    <option value="150">150 mm</option>
+                    <option value="200">200 mm</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">ارتفاع آزاد دیوار h_w (m)</label>
+                  <input id="st-hw" type="text" inputmode="decimal" value="3.0" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">ضریب طول موثر k</label>
+                  <select id="st-k" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white">
+                    <option value="0.8">0.8 (تکیه‌گاه مهارشده)</option>
+                    <option value="1.0">1.0 (مفصلی دو سر)</option>
+                  </select>
+                </div>
+                <div class="col-span-2">
+                  <label class="block text-slate-600 font-semibold mb-1">طول دیوار بررسی‌شده L_w (متر)</label>
+                  <input id="st-lw" type="text" inputmode="decimal" value="1.0" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+              </div>
+              <div id="st-axial-out" class="bg-white rounded-xl border border-slate-200 p-3.5 text-xs space-y-2"></div>
+            </div>
+
+            <!-- 2B: In-Plane Shear Capacity -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+              <h3 class="font-bold text-slate-900 text-sm sm:text-base border-b border-slate-200 pb-2">۲. ظرفیت برشی درون‌صفحه (مبحث ۹ و ۲۸۰۰)</h3>
+              <div class="grid grid-cols-2 gap-3 text-xs">
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">تسلیم فولاد f_y (MPa)</label>
+                  <input id="st-fy" type="text" inputmode="decimal" value="400" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">تعداد لایه شبکه</label>
+                  <select id="st-layers" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white">
+                    <option value="1">یک شبکه (وسط هسته)</option>
+                    <option value="2">دو شبکه (طرفین)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">قطر میلگرد افقی (mm)</label>
+                  <select id="st-db" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white">
+                    <option value="8">Φ8</option>
+                    <option value="10" selected>Φ10</option>
+                    <option value="12">Φ12</option>
+                    <option value="14">Φ14</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">فاصله میلگردها (cm)</label>
+                  <input id="st-s" type="text" inputmode="decimal" value="20" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+              </div>
+              <div id="st-shear-out" class="bg-white rounded-xl border border-slate-200 p-3.5 text-xs space-y-2"></div>
+            </div>
+
+            <!-- 2C: Thermal Analysis (Mabhas 19) -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+              <h3 class="font-bold text-slate-900 text-sm sm:text-base border-b border-slate-200 pb-2">۳. تحلیل حرارتی دیوار (مبحث ۱۹ ویرایش پنجم)</h3>
+              <div class="grid grid-cols-2 gap-3 text-xs">
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">ضخامت هر پنل EPS (cm)</label>
+                  <input id="th-eps" type="text" inputmode="decimal" value="5" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">λ پلی‌استایرن (W/m·K)</label>
+                  <input id="th-lambda" type="text" inputmode="decimal" value="0.038" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">ضخامت اندود دوطرف (cm)</label>
+                  <input id="th-render" type="text" inputmode="decimal" value="2" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-slate-600 font-semibold mb-1">سقف مجاز U_max (W/m²·K)</label>
+                  <input id="th-umax" type="text" inputmode="decimal" value="0.55" class="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white tabular-nums" />
+                </div>
+              </div>
+              <div id="st-thermal-out" class="bg-white rounded-xl border border-slate-200 p-3.5 text-xs space-y-2"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: ROOF EPS CALCULATOR -->
+        <div id="calc-panel-roof" class="calc-panel hidden bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm print-card">
+          <div class="grid lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-4">
+              <h3 class="font-bold text-lg text-slate-900 border-b border-slate-100 pb-3">متره یونولیت سقفی پایار (نشریه ۵۴۳ و مبحث ۹)</h3>
+              <div class="grid sm:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="sm:col-span-2">
+                  <label class="block text-xs font-bold text-slate-600 mb-1">مساحت کل سقف (مترمربع)</label>
+                  <input id="rf-area" type="text" inputmode="decimal" value="120" class="w-full rounded-xl border border-slate-300 px-3 py-2 brand-ring tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">آکس تیرچه‌ها (سانتی‌متر)</label>
+                  <select id="rf-axis" class="w-full rounded-xl border border-slate-300 px-3 py-2 bg-white">
+                    <option value="50">۵۰ سانتی‌متر</option>
+                    <option value="70">۷۰ سانتی‌متر</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">ارتفاع یونولیت سقفی</label>
+                  <select id="rf-height" class="w-full rounded-xl border border-slate-300 px-3 py-2 bg-white">
+                    <option value="20">۲۰ سانتی‌متر</option>
+                    <option value="25" selected>۲۵ سانتی‌متر</option>
+                    <option value="30">۳۰ سانتی‌متر</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">ضخامت بتن پوششی (cm)</label>
+                  <input id="rf-topping" type="text" inputmode="decimal" value="5" class="w-full rounded-xl border border-slate-300 px-3 py-2 tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-600 mb-1">درصد پرت (٪)</label>
+                  <input id="rf-waste" type="text" inputmode="decimal" value="5" class="w-full rounded-xl border border-slate-300 px-3 py-2 tabular-nums" />
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-4">
+              <div class="grid sm:grid-cols-3 gap-4">
+                <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4">
+                  <div class="text-xs text-emerald-700">تعداد تقریبی یونولیت سقفی</div>
+                  <div class="text-2xl font-black brand-text tabular-nums mt-1" id="rf-out-blocks">-</div>
+                  <div class="text-[11px] text-emerald-800/80 mt-1">بر مبنای طول استاندارد ۲ متر</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                  <div class="text-xs text-slate-500">حجم تقریبی بتن سقف</div>
+                  <div class="text-2xl font-black text-slate-900 tabular-nums mt-1" id="rf-out-concrete">-</div>
+                  <div class="text-[11px] text-slate-500 mt-1">بتن دال پوششی + جان تیرچه</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                  <div class="text-xs text-slate-500">تخمین میلگرد حرارتی</div>
+                  <div class="text-2xl font-black text-slate-900 tabular-nums mt-1" id="rf-out-rebar">-</div>
+                  <div class="text-[11px] text-slate-500 mt-1">حدود ۳.۵ کیلوگرم در هر m²</div>
+                </div>
+              </div>
+              <div class="text-xs text-slate-500 bg-slate-50 rounded-xl p-3.5 border border-slate-200 leading-relaxed">
+                <strong>یادداشت:</strong> این ارقام برآورد تقریبی هستند و تعداد دقیق بلوک‌ها، حجم بتن مصرفی و میلگرد حرارتی/تقویتی وابسته به نقشه تیرچه‌ریزی، عرض پاشنه تیرچه‌ها و جزئیات سازه‌ای پروژه است.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ARTICLES & PROJECTS -->
+    <section id="articles" class="py-14 sm:py-20 bg-white border-b border-slate-200 no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        <!-- Articles -->
+        <div>
+          <div class="mb-8">
+            <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-2">دانشنامه فنی</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">مقالات، اخبار و راهنماهای اجرایی</h2>
+          </div>
+          <div id="articles-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+
+        <!-- Projects -->
+        <div id="projects">
+          <div class="mb-8">
+            <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-2">نمونه‌کارها</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">گالری پروژه‌های اجراشده</h2>
+          </div>
+          <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section id="faq" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200 no-print">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="inline-block text-xs font-bold brand-text brand-soft-bg px-3 py-1 rounded-full mb-2">پرسش‌های پرتکرار</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">سوالات متداول</h2>
+        </div>
+        <div id="faq-list" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT & CONSULTATION FORM -->
+    <section id="contact" class="py-14 sm:py-20 bg-white no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl">
+            <div>
+              <span class="text-xs font-semibold text-emerald-400">ارتباط مستقیم با کارخانه</span>
+              <h2 class="text-2xl font-extrabold mt-1" data-bind="brandName">آی‌سی‌اف پایار لرستان</h2>
+              <p class="text-slate-300 text-sm mt-2">برای دریافت مشاوره فنی، استعلام قیمت روز و ثبت سفارش، با ما در تماس باشید.</p>
+            </div>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center shrink-0 text-emerald-400">📍</span>
+                <div>
+                  <div class="text-slate-400 text-xs">نشانی کارخانه</div>
+                  <div class="font-semibold mt-0.5" data-bind="address">استان لرستان، کوهدشت، ناحیه صنعتی خوشناموند</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center shrink-0 text-emerald-400">📞</span>
+                <div>
+                  <div class="text-slate-400 text-xs">شماره تماس مستقیم</div>
+                  <a id="contact-phone-link" href="tel:09163673296" class="font-bold text-lg text-emerald-400 hover:text-emerald-300 tabular-nums dir-ltr inline-block mt-0.5" data-bind="phone">09163673296</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center shrink-0 text-sky-400">✈️</span>
+                <div>
+                  <div class="text-slate-400 text-xs">کانال و پشتیبانی تلگرام</div>
+                  <a id="contact-tg-link" href="https://t.me/payar_icf" target="_blank" rel="noopener" class="font-bold text-sky-400 hover:text-sky-300 mt-0.5 inline-block">@<span data-bind="telegram">payar_icf</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl font-extrabold text-slate-900 mb-2">ثبت درخواست مشاوره و پیش‌فاکتور</h3>
+            <p class="text-slate-600 text-sm mb-6">درخواست شما در صندوق درخواست‌های پنل مدیریت مرورگر ذخیره می‌شود و می‌توانید متن آماده را کپی یا مستقیماً در تلگرام ارسال کنید.</p>
+
+            <form id="contact-form" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">نام و نام خانوادگی *</label>
+                  <input id="cf-name" type="text" required placeholder="مثلاً: علی محمدی" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm brand-ring" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">شماره تماس *</label>
+                  <input id="cf-phone" type="tel" required placeholder="0916..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm brand-ring tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">شهر / مکان پروژه</label>
+                  <input id="cf-city" type="text" placeholder="کوهدشت / خرم‌آباد / ..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm brand-ring" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">متراژ تقریبی (مترمربع)</label>
+                  <input id="cf-area" type="text" inputmode="decimal" placeholder="مثلاً: 150" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm brand-ring tabular-nums" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">توضیحات پروژه</label>
+                <textarea id="cf-desc" rows="3" placeholder="تعداد طبقات، نوع سقف، زمان مورد نیاز و..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm brand-ring"></textarea>
+              </div>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <button type="submit" class="inline-flex items-center gap-2 rounded-xl brand-bg brand-bg-hover text-white font-bold px-5 py-2.5 text-sm transition shadow-sm">
+                  ثبت درخواست در سیستم
+                </button>
+                <button type="button" id="cf-copy-btn" class="inline-flex items-center gap-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-800 font-bold px-5 py-2.5 text-sm transition">
+                  کپی متن پیام
+                </button>
+                <button type="button" id="cf-tg-btn" class="inline-flex items-center gap-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold px-5 py-2.5 text-sm transition">
+                  ارسال مستقیم به تلگرام
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-8 border-t border-slate-800 text-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <svg viewBox="0 0 64 64" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="32,6 56,20 32,34 8,20" fill="#16A365"/>
+          <polygon points="8,20 32,34 32,58 8,44" fill="#0E7A4B"/>
+          <polygon points="56,20 32,34 32,58 56,44" fill="#0A5C38"/>
+        </svg>
+        <span>© تمامی حقوق برای <strong class="text-white" data-bind="brandName">آی‌سی‌اف پایار لرستان</strong> محفوظ است.</span>
+      </div>
+      <div class="flex items-center gap-4 text-xs">
+        <button type="button" onclick="openCmsModal()" class="text-emerald-400 hover:text-emerald-300 font-semibold">ورود به پنل مدیریت</button>
+        <span class="text-slate-600">|</span>
+        <span>نسخه مستقل بدون سرور (CMS)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARTICLE READER MODAL -->
+  <div id="article-modal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white border-b border-slate-100 px-6 py-4 flex items-center justify-between">
+        <span id="am-cat" class="text-xs font-bold brand-text brand-soft-bg px-2.5 py-1 rounded-full">دسته‌بندی</span>
+        <button type="button" id="am-close" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">✕</button>
+      </div>
+      <div class="p-6 space-y-4">
+        <h3 id="am-title" class="text-xl sm:text-2xl font-extrabold text-slate-900"></h3>
+        <div id="am-date" class="text-xs text-slate-400"></div>
+        <img id="am-img" src="" alt="" class="hidden w-full h-56 object-cover rounded-xl border border-slate-200" />
+        <div id="am-content" class="text-slate-700 text-sm sm:text-base leading-8 whitespace-pre-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CMS LOGIN & FULLSCREEN DASHBOARD MODAL -->
+  <div id="cms-modal" class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 no-print">
+    <!-- Login View -->
+    <div id="cms-login-view" class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-extrabold text-slate-900">ورود به پنل مدیریت بدون سرور</h3>
+        <button type="button" class="cms-close-btn p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">✕</button>
+      </div>
+      <p class="text-xs text-slate-500 leading-relaxed bg-slate-50 p-3 rounded-xl border border-slate-200">
+        <strong>یادداشت شفاف:</strong> چون این سایت کاملاً بدون سرور است، رمز پیش‌فرض (<strong>1234</strong>) برای راحتی مدیریت و جلوگیری از تغییر تصادفی روی مرورگر شما قرار داده شده است. پس از ویرایش، از تب «انتشار و پشتیبان‌گیری» فایل <code>index.html</code> جدید را دانلود و آپلود کنید.
+      </p>
+      <form id="cms-login-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">رمز ورود مدیر</label>
+          <input id="cms-pin-input" type="password" inputmode="numeric" placeholder="پیش‌فرض: 1234" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm brand-ring" />
+        </div>
+        <div id="cms-login-error" class="text-xs text-red-600 hidden font-semibold">رمز عبور نادرست است.</div>
+        <button type="submit" class="w-full rounded-xl brand-bg brand-bg-hover text-white font-bold py-2.5 text-sm transition">ورود به داشبورد</button>
+      </form>
+    </div>
+
+    <!-- Dashboard View -->
+    <div id="cms-dashboard-view" class="hidden bg-slate-50 rounded-2xl w-full max-w-6xl h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-slate-200">
+      <!-- Topbar -->
+      <div class="bg-slate-900 text-white px-5 py-3.5 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-3">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+          <span class="font-extrabold text-sm sm:text-base">پنل مدیریت محتوای آی‌سی‌اف پایار لرستان</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="exportPublishHtml()" class="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold text-xs px-3 py-1.5 transition">
+            دانلود index.html آماده انتشار
+          </button>
+          <button type="button" class="cms-close-btn px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold">بستن پنل</button>
+        </div>
+      </div>
+
+      <!-- Nav Tabs -->
+      <div class="bg-white border-b border-slate-200 px-4 py-2 flex gap-2 overflow-x-auto shrink-0 text-xs font-bold">
+        <button type="button" data-cms-tab="settings" class="cms-tab-btn px-3 py-2 rounded-lg brand-bg text-white whitespace-nowrap">۱. تنظیمات برند</button>
+        <button type="button" data-cms-tab="rates" class="cms-tab-btn px-3 py-2 rounded-lg bg-slate-100 text-slate-700 whitespace-nowrap">۲. نرخ‌ها و مشخصات فنی</button>
+        <button type="button" data-cms-tab="benefits" class="cms-tab-btn px-3 py-2 rounded-lg bg-slate-100 text-slate-700 whitespace-nowrap">۳. مزایا و تاریخچه</button>
+        <button type="button" data-cms-tab="content" class="cms-tab-btn px-3 py-2 rounded-lg bg-slate-100 text-slate-700 whitespace-nowrap">۴. محصولات و مقالات</button>
+        <button type="button" data-cms-tab="media" class="cms-tab-btn px-3 py-2 rounded-lg bg-slate-100 text-slate-700 whitespace-nowrap">۵. پروژه‌ها و FAQ</button>
+        <button type="button" data-cms-tab="inquiries" class="cms-tab-btn px-3 py-2 rounded-lg bg-slate-100 text-slate-700 whitespace-nowrap">۶. صندوق درخواست‌ها</button>
+        <button type="button" data-cms-tab="export" class="cms-tab-btn px-3 py-2 rounded-lg bg-amber-100 text-amber-900 whitespace-nowrap">۷. انتشار و پشتیبان‌گیری</button>
+      </div>
+
+      <!-- Body -->
+      <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6">
+        <!-- Tab 1: Brand Settings -->
+        <div id="cms-tab-settings" class="cms-panel space-y-4">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <h4 class="font-bold text-slate-900">اطلاعات کلی و تنظیمات برند</h4>
+            <div class="grid sm:grid-cols-2 gap-4 text-xs sm:text-sm">
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">نام برند</label><input id="set-brandName" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">زیرعنوان برند</label><input id="set-brandSub" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div class="sm:col-span-2"><label class="block text-xs font-bold text-slate-600 mb-1">شعار اصلی</label><input id="set-slogan" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div class="sm:col-span-2"><label class="block text-xs font-bold text-slate-600 mb-1">تیتر بخش نخست (Hero)</label><input id="set-heroTitle" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div class="sm:col-span-2"><label class="block text-xs font-bold text-slate-600 mb-1">توضیح بخش نخست</label><textarea id="set-heroDesc" rows="2" class="w-full rounded-lg border border-slate-300 px-3 py-2"></textarea></div>
+              <div class="sm:col-span-2"><label class="block text-xs font-bold text-slate-600 mb-1">نشانی کارخانه</label><input id="set-address" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">شماره تماس</label><input id="set-phone" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">آیدی تلگرام (بدون @)</label><input id="set-telegram" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">رنگ اصلی سازمانی</label><input id="set-primaryColor" type="color" class="w-full h-10 rounded-lg border border-slate-300 p-1 cursor-pointer" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">رمز ورود پنل مدیریت</label><input id="set-adminPin" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div class="sm:col-span-2"><label class="block text-xs font-bold text-slate-600 mb-1">لینک اختیاری Google Apps Script (برای دریافت JSON زنده)</label><input id="set-googleScriptUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+            </div>
+            <button type="button" id="save-settings-btn" class="rounded-xl brand-bg brand-bg-hover text-white font-bold px-5 py-2.5 text-sm">ذخیره تنظیمات برند</button>
+          </div>
+        </div>
+
+        <!-- Tab 2: Rates & Specs -->
+        <div id="cms-tab-rates" class="cms-panel hidden space-y-4">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <h4 class="font-bold text-slate-900">نرخ‌های پایه محاسبه‌گر (تومان)</h4>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm">
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">قیمت هر قالب ICF</label><input id="rt-blockPrice" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">قیمت بتن (هر m³)</label><input id="rt-concretePriceM3" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">قیمت میلگرد (هر kg)</label><input id="rt-rebarPriceKg" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">دستمزد اجرا (هر m²)</label><input id="rt-laborPriceM2" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+            </div>
+            <h4 class="font-bold text-slate-900 pt-3">مشخصات ابعادی قالب</h4>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm">
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">طول قالب (cm)</label><input id="sp-lengthCm" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">ارتفاع قالب (cm)</label><input id="sp-heightCm" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">ضخامت هر پنل EPS (cm)</label><input id="sp-epsThickCm" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+              <div><label class="block text-xs font-bold text-slate-600 mb-1">تعداد کل رابط پلیمری</label><input id="sp-tiesTotal" type="number" class="w-full rounded-lg border border-slate-300 px-3 py-2" /></div>
+            </div>
+            <button type="button" id="save-rates-btn" class="rounded-xl brand-bg brand-bg-hover text-white font-bold px-5 py-2.5 text-sm">ذخیره نرخ‌ها و مشخصات فنی</button>
+          </div>
+        </div>
+
+        <!-- Tab 3: Benefits & History -->
+        <div id="cms-tab-benefits" class="cms-panel hidden space-y-6">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div class="flex items-center justify-between"><h4 class="font-bold text-slate-900">مدیریت مزایا</h4><button type="button" onclick="addBenefitPrompt()" class="text-xs font-bold brand-bg text-white px-3 py-1.5 rounded-lg">+ افزودن مزیت جدید</button></div>
+            <div id="cms-benefits-list" class="space-y-2"></div>
+          </div>
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div class="flex items-center justify-between"><h4 class="font-bold text-slate-900">مدیریت خط زمانی تاریخچه (جهان و ایران)</h4><button type="button" onclick="addHistoryPrompt()" class="text-xs font-bold brand-bg text-white px-3 py-1.5 rounded-lg">+ افزودن آیتم تاریخچه</button></div>
+            <div id="cms-history-list" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Products & Articles -->
+        <div id="cms-tab-content" class="cms-panel hidden space-y-6">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div class="flex items-center justify-between"><h4 class="font-bold text-slate-900">مدیریت محصولات</h4><button type="button" onclick="addProductPrompt()" class="text-xs font-bold brand-bg text-white px-3 py-1.5 rounded-lg">+ افزودن محصول</button></div>
+            <div id="cms-products-list" class="space-y-2"></div>
+          </div>
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div class="flex items-center justify-between"><h4 class="font-bold text-slate-900">مدیریت مقالات و اخبار</h4><button type="button" onclick="addArticlePrompt()" class="text-xs font-bold brand-bg text-white px-3 py-1.5 rounded-lg">+ افزودن مقاله جدید</button></div>
+            <div id="cms-articles-list" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Projects & FAQ -->
+        <div id="cms-tab-media" class="cms-panel hidden space-y-6">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div class="flex items-center justify-between"><h4 class="font-bold text-slate-900">مدیریت گالری پروژه‌ها</h4><button type="button" onclick="addProjectPrompt()" class="text-xs font-bold brand-bg text-white px-3 py-1.5 rounded-lg">+ افزودن پروژه</button></div>
+            <div id="cms-projects-list" class="space-y-2"></div>
+          </div>
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div class="flex items-center justify-between"><h4 class="font-bold text-slate-900">مدیریت سوالات متداول (FAQ)</h4><button type="button" onclick="addFaqPrompt()" class="text-xs font-bold brand-bg text-white px-3 py-1.5 rounded-lg">+ افزودن سوال</button></div>
+            <div id="cms-faqs-list" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- Tab 6: Inquiries Inbox -->
+        <div id="cms-tab-inquiries" class="cms-panel hidden">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <h4 class="font-bold text-slate-900">صندوق درخواست‌های مشاوره (ذخیره‌شده در این مرورگر)</h4>
+            <div id="cms-inquiries-list" class="space-y-3"></div>
+          </div>
+        </div>
+
+        <!-- Tab 7: Export & Publish Without Paid Hosting -->
+        <div id="cms-tab-export" class="cms-panel hidden space-y-5">
+          <div class="bg-amber-50 border border-amber-300 rounded-2xl p-6 space-y-4">
+            <h4 class="font-extrabold text-lg text-amber-950">انتشار رایگان و بدون نیاز به هاست پولی</h4>
+            <p class="text-xs sm:text-sm text-amber-900 leading-relaxed">
+              وقتی تغییرات خود را در پنل مدیریت انجام دادید، روی دکمه طلایی زیر کلیک کنید تا کل سایت همراه با آخرین اطلاعات شما در یک فایل <code>index.html</code> دانلود شود. سپس کافی است این یک فایل را روی یکی از سرویس‌های رایگان آپلود کنید تا همه بازدیدکنندگان نسخه جدید را ببینند!
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <button type="button" onclick="exportPublishHtml()" class="rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-6 py-3 text-sm shadow-md transition">
+                دانلود فایل HTML آماده انتشار (index.html)
+              </button>
+              <button type="button" onclick="exportJsonBackup()" class="rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold px-5 py-3 text-sm transition">
+                دانلود پشتیبان JSON
+              </button>
+              <label class="rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-800 font-bold px-5 py-3 text-sm cursor-pointer transition">
+                بازیابی از فایل JSON
+                <input id="import-json-input" type="file" accept=".json,application/json" class="hidden" />
+              </label>
+              <button type="button" onclick="resetToDefaults()" class="rounded-xl bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 font-bold px-5 py-3 text-sm transition">
+                بازگردانی به پیش‌فرض کارخانه
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <h5 class="font-bold text-slate-900 text-base">راهنمای انتشار رایگان در کمتر از ۵ دقیقه:</h5>
+            <ol class="list-decimal list-inside space-y-1.5">
+              <li><strong>Netlify Drop:</strong> وارد سایت app.netlify.com/drop شوید و فایل <code>index.html</code> دانلودشده را داخل کادر بکشید تا لینک اینترنتی فوری بگیرید.</li>
+              <li><strong>GitHub Pages:</strong> یک مخزن (Repository) رایگان بسازید، فایل <code>index.html</code> را آپلود کنید و از Settings &gt; Pages گزینه main را فعال کنید.</li>
+              <li><strong>Cloudflare Pages:</strong> فایل <code>index.html</code> را در بخش Direct Upload بارگذاری کنید تا با سرعت بسیار بالا روی CDN رایگان منتشر شود.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script>
+    (function () {
+      const STORAGE_KEY = 'payar_icf_site_data_v1';
+      let currentCoreCm = 15;
+      let currentHistFilter = 'all';
+      let state = loadInitialState();
+
+      /* -------- Utility Helpers -------- */
+      function safeGetEmbedded() {
+        const el = document.getElementById('embedded-site-data');
+        if (!el) return {};
+        return JSON.parse(el.textContent);
+      }
+
+      function loadInitialState() {
+        const embedded = safeGetEmbedded();
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            return Object.assign({}, embedded, parsed);
+          }
+        } catch (e) {
+          console.warn('localStorage not available:', e);
+        }
+        return embedded;
+      }
+
+      function persistState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          console.warn('Could not save to localStorage:', e);
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function parseNum(val, fallback = 0) {
+        if (val === null || val === undefined) return fallback;
+        const map = { '۰':'0','۱':'1','۲':'2','۳':'3','۴':'4','۵':'5','۶':'6','۷':'7','۸':'8','۹':'9', '٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9', '٬':'', ',':'' };
+        const clean = String(val).replace(/[۰-۹٠-٩٬,]/g, ch => map[ch] ?? ch).trim();
+        const n = parseFloat(clean);
+        return Number.isFinite(n) ? n : fallback;
+      }
+
+      function fmtNum(n, decimals = 0) {
+        return Number(n || 0).toLocaleString('fa-IR', { maximumFractionDigits: decimals, minimumFractionDigits: decimals });
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const msgEl = document.getElementById('toast-msg');
+        msgEl.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.add('hidden'), 3200);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast('متن با موفقیت کپی شد.')).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      }
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('متن کپی شد.'); } catch (e) { showToast('کپی انجام نشد.'); }
+        document.body.removeChild(ta);
+      }
+
+      /* -------- Render Public Site -------- */
+      function applyThemeAndBindings() {
+        const s = state.settings || {};
+        document.documentElement.style.setProperty('--brand-primary', s.primaryColor || '#0E7A4B');
+        document.documentElement.style.setProperty('--brand-accent', s.accentColor || '#16A365');
+        document.title = `${s.brandName || 'آی‌سی‌اف پایار لرستان'} | ${s.brandSub || ''}`;
+
+        document.querySelectorAll('[data-bind]').forEach(el => {
+          const key = el.getAttribute('data-bind');
+          if (s[key] !== undefined) el.textContent = s[key];
+        });
+
+        const phone = s.phone || '09163673296';
+        const tg = (s.telegram || 'payar_icf').replace(/^@/, '');
+        ['hero-phone-link', 'contact-phone-link'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = `tel:${phone}`;
+        });
+        ['hero-tg-link', 'contact-tg-link'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = `https://t.me/${tg}`;
+        });
+
+        document.getElementById('hero-stat-area').textContent = state.specs.areaM2 || 0.36;
+        document.getElementById('hero-stat-ties').textContent = state.specs.tiesTotal || 11;
+      }
+
+      function renderSpecsDiagram() {
+        const sp = state.specs;
+        const totalCm = sp.epsThickCm * 2 + currentCoreCm;
+
+        document.getElementById('btn-core-15').className = `core-toggle-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition ${currentCoreCm === 15 ? 'brand-bg text-white' : 'text-slate-600 hover:bg-slate-100'}`;
+        document.getElementById('btn-core-20').className = `core-toggle-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition ${currentCoreCm === 20 ? 'brand-bg text-white' : 'text-slate-600 hover:bg-slate-100'}`;
+
+        document.getElementById('spec-core-badge').textContent = `هسته ${fmtNum(currentCoreCm)} سانتی‌متر`;
+        document.getElementById('spec-length').textContent = `${fmtNum(sp.lengthCm)} سانتی‌متر`;
+        document.getElementById('spec-height').textContent = `${fmtNum(sp.heightCm)} سانتی‌متر`;
+        document.getElementById('spec-area').textContent = `${fmtNum(sp.areaM2, 2)} مترمربع`;
+        document.getElementById('spec-eps').textContent = `${fmtNum(sp.epsThickCm)} سانتی‌متر (مجموع ${fmtNum(sp.epsThickCm * 2)} سانتی‌متر)`;
+        document.getElementById('spec-core').textContent = `${fmtNum(currentCoreCm)} سانتی‌متر`;
+        document.getElementById('spec-total').textContent = `${fmtNum(totalCm)} سانتی‌متر`;
+        document.getElementById('spec-ties').textContent = `${fmtNum(sp.tiesTotal)} عدد (${fmtNum(sp.tiesTop)} بالا، ${fmtNum(sp.tiesBottom)} پایین - فاصله ${fmtNum(sp.tieSpacingCm)} سانتی‌متر)`;
+        document.getElementById('spec-price').textContent = `${fmtNum(state.rates.blockPrice)} تومان`;
+
+        // Update SVG Cross Section
+        const coreW = currentCoreCm === 20 ? 84 : 64;
+        const epsL = document.getElementById('svg-eps-left');
+        const coreR = document.getElementById('svg-core-rect');
+        const epsR = document.getElementById('svg-eps-right');
+        const tie1 = document.getElementById('svg-tie-bar-1');
+        const tie2 = document.getElementById('svg-tie-bar-2');
+        const coreLbl = document.getElementById('svg-core-label');
+        const totLine = document.getElementById('svg-total-line');
+        const totLbl = document.getElementById('svg-total-label');
+
+        const startX = 72 - (coreW + 56) / 2;
+        epsL.setAttribute('x', startX);
+        coreR.setAttribute('x', startX + 28);
+        coreR.setAttribute('width', coreW);
+        epsR.setAttribute('x', startX + 28 + coreW);
+        tie1.setAttribute('x', startX + 6);
+        tie1.setAttribute('width', coreW + 44);
+        tie2.setAttribute('x', startX + 6);
+        tie2.setAttribute('width', coreW + 44);
+        coreLbl.textContent = `بتن ${fmtNum(currentCoreCm)}`;
+        totLine.setAttribute('x1', startX);
+        totLine.setAttribute('x2', startX + 56 + coreW);
+        totLbl.textContent = `ضخامت خام: ${fmtNum(totalCm)} cm`;
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById('products-grid');
+        grid.innerHTML = (state.products || []).map(p => `
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-bold brand-text brand-soft-bg px-2.5 py-1 rounded-full">${escapeHtml(p.category)}</span>
+                <span class="text-xs font-semibold text-slate-500">${escapeHtml(p.priceText)}</span>
+              </div>
+              <h4 class="font-extrabold text-slate-900 text-base mb-2">${escapeHtml(p.name)}</h4>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">${escapeHtml(p.desc)}</p>
+              <ul class="space-y-1.5 text-xs text-slate-700">
+                ${(p.features || []).map(f => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full brand-bg shrink-0"></span>${escapeHtml(f)}</li>`).join('')}
+              </ul>
+            </div>
+            <a href="#contact" class="mt-5 inline-flex items-center justify-center rounded-xl bg-white border border-slate-300 hover:border-emerald-600 hover:text-emerald-700 text-slate-800 font-bold py-2.5 text-xs transition">
+              استعلام و ثبت سفارش
+            </a>
+          </div>
+        `).join('');
+      }
+
+      function renderBenefits() {
+        const icons = {
+          shield: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+          thermo: '<path stroke-linecap="round" stroke-linejoin="round" d="M14 14.76V3.5a2.5 2.5 0 00-5 0v11.26a4.5 4.5 0 105 0z"/>',
+          bolt: '<path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>',
+          energy: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>',
+          flame: '<path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>',
+          climate: '<path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064"/>'
+        };
+        const grid = document.getElementById('benefits-grid');
+        grid.innerHTML = (state.benefits || []).map(b => `
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl brand-soft-bg brand-text flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">${icons[b.icon] || icons.shield}</svg>
+            </div>
+            <h4 class="font-extrabold text-slate-900 text-base mb-2">${escapeHtml(b.title)}</h4>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">${escapeHtml(b.desc)}</p>
+          </div>
+        `).join('');
+      }
+
+      function renderHistory() {
+        const list = document.getElementById('history-timeline');
+        const items = (state.history || []).filter(h => currentHistFilter === 'all' || h.scope === currentHistFilter);
+        list.innerHTML = items.map(h => `
+          <div class="relative bg-slate-50 border border-slate-200 rounded-2xl p-5 shadow-sm">
+            <span class="absolute -right-[33px] sm:-right-[41px] top-6 w-4 h-4 rounded-full ${h.scope === 'iran' ? 'bg-emerald-600' : 'bg-slate-900'} ring-4 ring-white"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${h.scope === 'iran' ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-200 text-slate-800'}">
+                ${h.scope === 'iran' ? 'ایران' : 'جهان'}
+              </span>
+              <span class="text-xs font-bold brand-text">${escapeHtml(h.period)}</span>
+            </div>
+            <h4 class="font-extrabold text-slate-900 text-base mb-1.5">${escapeHtml(h.title)}</h4>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">${escapeHtml(h.desc)}</p>
+          </div>
+        `).join('');
+      }
+
+      function renderArticles() {
+        const grid = document.getElementById('articles-grid');
+        grid.innerHTML = (state.articles || []).map(a => `
+          <article class="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+            <div>
+              ${a.image ? `<img src="${escapeHtml(a.image)}" alt="${escapeHtml(a.title)}" class="w-full h-44 object-cover" />` : `<div class="h-28 bg-gradient-to-l from-slate-900 to-emerald-900 flex items-center px-5 text-emerald-200 text-xs font-bold">${escapeHtml(a.category)}</div>`}
+              <div class="p-5">
+                <div class="flex items-center justify-between text-[11px] text-slate-500 mb-2">
+                  <span class="font-bold brand-text">${escapeHtml(a.category)}</span>
+                  <span>${escapeHtml(a.date)}</span>
+                </div>
+                <h4 class="font-extrabold text-slate-900 text-base mb-2">${escapeHtml(a.title)}</h4>
+                <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">${escapeHtml(a.summary)}</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <button type="button" onclick="openArticleModal('${escapeHtml(a.id)}')" class="w-full rounded-xl bg-white border border-slate-300 hover:border-emerald-600 hover:text-emerald-700 font-bold py-2 text-xs transition">مطالعه کامل مقاله</button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      function renderProjects() {
+        const grid = document.getElementById('projects-grid');
+        grid.innerHTML = (state.projects || []).map(p => `
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+            ${p.image ? `<img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" class="w-full h-48 object-cover" />` : `<div class="h-36 bg-slate-800 flex flex-col items-center justify-center text-emerald-300 p-4 text-center"><span class="text-xs font-bold">${escapeHtml(p.category)}</span><span class="text-slate-400 text-[11px] mt-1">${escapeHtml(p.location)}</span></div>`}
+            <div class="p-5">
+              <h4 class="font-extrabold text-slate-900 text-base mb-1">${escapeHtml(p.title)}</h4>
+              <div class="text-[11px] text-slate-500 mb-2">${escapeHtml(p.location)} | متراژ: ${escapeHtml(p.area)}</div>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">${escapeHtml(p.desc)}</p>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function renderFaqs() {
+        const list = document.getElementById('faq-list');
+        list.innerHTML = (state.faqs || []).map((f, idx) => `
+          <details class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 group" ${idx === 0 ? 'open' : ''}>
+            <summary class="font-bold text-slate-900 text-sm sm:text-base cursor-pointer flex items-center justify-between gap-2 list-none">
+              <span>${escapeHtml(f.q)}</span>
+              <span class="brand-text font-black text-lg transition group-open:rotate-45">+</span>
+            </summary>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3 pt-3 border-t border-slate-100">${escapeHtml(f.a)}</p>
+          </details>
+        `).join('');
+      }
+
+      /* -------- Calculators -------- */
+      function initCalcRatesFromState() {
+        document.getElementById('est-rate-block').value = state.rates.blockPrice;
+        document.getElementById('est-rate-concrete').value = state.rates.concretePriceM3;
+        document.getElementById('est-rate-rebar').value = state.rates.rebarPriceKg;
+        document.getElementById('est-rate-labor').value = state.rates.laborPriceM2;
+      }
+
+      function calcWallEstimation() {
+        const L = parseNum(document.getElementById('est-length').value, 0);
+        const H = parseNum(document.getElementById('est-height').value, 0);
+        const open = parseNum(document.getElementById('est-openings').value, 0);
+        const coreCm = parseNum(document.getElementById('est-core').value, 15);
+        const wastePct = parseNum(document.getElementById('est-waste').value, 5);
+        const rebarChoice = document.getElementById('est-rebar').value;
+
+        const netArea = Math.max(0, L * H - open);
+        const wasteMul = 1 + wastePct / 100;
+        const blockArea = state.specs.areaM2 || 0.36;
+        const blocks = Math.ceil((netArea / blockArea) * wasteMul);
+        const panels = blocks * 2;
+        const ties = blocks * (state.specs.tiesTotal || 11);
+        const concreteM3 = netArea * (coreCm / 100) * wasteMul;
+
+        // Rebar weight: diameter -> kg/m ≈ d^2 / 162
+        const [dStr, sStr] = rebarChoice.split('-');
+        const d = parseNum(dStr, 10);
+        const sCm = parseNum(sStr, 20);
+        const kgPerM = (d * d) / 162;
+        const metersPerM2OneDir = 1 / (sCm / 100);
+        const rebarKg = netArea * (metersPerM2OneDir * 2 * 2) * kgPerM * 1.15; // double mat (H+V) + 15% lap
+
+        const rBlock = parseNum(document.getElementById('est-rate-block').value, state.rates.blockPrice);
+        const rConc = parseNum(document.getElementById('est-rate-concrete').value, state.rates.concretePriceM3);
+        const rRebar = parseNum(document.getElementById('est-rate-rebar').value, state.rates.rebarPriceKg);
+        const rLabor = parseNum(document.getElementById('est-rate-labor').value, state.rates.laborPriceM2);
+
+        const cBlocks = blocks * rBlock;
+        const cConc = concreteM3 * rConc;
+        const cRebar = rebarKg * rRebar;
+        const cLabor = netArea * rLabor;
+        const total = cBlocks + cConc + cRebar + cLabor;
+
+        document.getElementById('res-net-area').textContent = `${fmtNum(netArea, 1)} m²`;
+        document.getElementById('res-blocks').textContent = `${fmtNum(blocks)} قالب`;
+        document.getElementById('res-panels').textContent = `${fmtNum(panels)} عدد`;
+        document.getElementById('res-ties').textContent = `${fmtNum(ties)} عدد`;
+        document.getElementById('res-concrete').textContent = `${fmtNum(concreteM3, 2)} m³`;
+        document.getElementById('res-rebar').textContent = `${fmtNum(rebarKg, 0)} kg`;
+        document.getElementById('res-total-cost').textContent = `${fmtNum(total)} تومان`;
+
+        const items = [
+          { label: 'قالب ICF پایار', val: cBlocks, color: 'bg-emerald-600' },
+          { label: 'بتن مصرفی', val: cConc, color: 'bg-slate-700' },
+          { label: 'میلگرد (افقی و قائم)', val: cRebar, color: 'bg-sky-600' },
+          { label: 'دستمزد اجرا', val: cLabor, color: 'bg-amber-500' }
+        ];
+        document.getElementById('cost-bars').innerHTML = items.map(it => {
+          const pct = total > 0 ? Math.round((it.val / total) * 100) : 0;
+          return `
+            <div>
+              <div class="flex justify-between mb-1">
+                <span class="font-semibold text-slate-700">${it.label} (${fmtNum(pct)}٪)</span>
+                <span class="font-bold text-slate-900 tabular-nums">${fmtNum(it.val)} تومان</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full ${it.color} rounded-full" style="width:${pct}%"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function calcStructuralChecks() {
+        // 1. Axial
+        const fc = parseNum(document.getElementById('st-fc').value, 25);
+        const tc = parseNum(document.getElementById('st-tc').value, 150);
+        const hw = parseNum(document.getElementById('st-hw').value, 3.0) * 1000; // mm
+        const k = parseNum(document.getElementById('st-k').value, 0.8);
+        const lw = parseNum(document.getElementById('st-lw').value, 1.0) * 1000; // mm
+
+        const slenderness = (k * hw) / tc;
+        const slendOk = slenderness <= 25;
+        const Ag = tc * lw; // mm2
+        const phiAxial = 0.65;
+        const factor = Math.max(0, 1 - Math.pow((k * hw) / (32 * tc), 2));
+        const phiPn_kN = (0.55 * phiAxial * fc * Ag * factor) / 1000;
+        const phiPn_ton = phiPn_kN / 9.81;
+
+        document.getElementById('st-axial-out').innerHTML = `
+          <div class="flex justify-between"><span>ضریب لاغری (k·h_w / t_c):</span><strong class="tabular-nums ${slendOk ? 'text-emerald-700' : 'text-red-600'}">${fmtNum(slenderness, 1)} (${slendOk ? 'مناسب ≤ ۲۵' : 'نیازمند بازبینی > ۲۵'})</strong></div>
+          <div class="flex justify-between"><span>ظرفیت محوری اسمی φP_n:</span><strong class="tabular-nums text-slate-900">${fmtNum(phiPn_kN, 0)} kN (${fmtNum(phiPn_ton, 1)} تن)</strong></div>
+          <div class="text-[11px] text-slate-500 pt-1">φ = 0.65 | روش تجربی دیوارهای بتنی مبحث ۹</div>
+        `;
+
+        // 2. Shear
+        const fy = parseNum(document.getElementById('st-fy').value, 400);
+        const layers = parseNum(document.getElementById('st-layers').value, 1);
+        const db = parseNum(document.getElementById('st-db').value, 10);
+        const sMm = parseNum(document.getElementById('st-s').value, 20) * 10;
+        const Av = layers * (Math.PI * db * db) / 4;
+        const rhoT = Av / (tc * sMm);
+        const rhoOk = rhoT >= 0.0025;
+        const dEff = 0.8 * lw;
+        const Vc_kN = (0.17 * Math.sqrt(fc) * tc * dEff) / 1000;
+        const Vs_kN = (rhoT * fy * tc * dEff) / 1000;
+        const phiVn_kN = 0.75 * (Vc_kN + Vs_kN);
+
+        document.getElementById('st-shear-out').innerHTML = `
+          <div class="flex justify-between"><span>درصد آرماتور افقی ρ_t:</span><strong class="tabular-nums ${rhoOk ? 'text-emerald-700' : 'text-amber-600'}">${(rhoT * 100).toFixed(3)}٪ (${rhoOk ? 'مناسب' : 'کمتر از ۰.۲۵٪'})</strong></div>
+          <div class="flex justify-between"><span>برش بتن V_c:</span><strong class="tabular-nums">${fmtNum(Vc_kN, 1)} kN</strong></div>
+          <div class="flex justify-between"><span>برش فولاد V_s:</span><strong class="tabular-nums">${fmtNum(Vs_kN, 1)} kN</strong></div>
+          <div class="flex justify-between border-t border-slate-100 pt-1.5"><span>ظرفیت برشی طراحی φV_n:</span><strong class="tabular-nums brand-text">${fmtNum(phiVn_kN, 1)} kN (${fmtNum(phiVn_kN/9.81, 1)} تن)</strong></div>
+        `;
+
+        // 3. Thermal
+        const epsM = parseNum(document.getElementById('th-eps').value, 5) / 100;
+        const lamEps = Math.max(0.01, parseNum(document.getElementById('th-lambda').value, 0.038));
+        const renderM = parseNum(document.getElementById('th-render').value, 2) / 100;
+        const uMax = parseNum(document.getElementById('th-umax').value, 0.55);
+
+        const Rsi = 0.13, Rso = 0.04;
+        const Rrender = (2 * renderM) / 1.0;
+        const Reps = (2 * epsM) / lamEps;
+        const Rcore = (tc / 1000) / 1.7;
+        const Rtotal = Rsi + Rso + Rrender + Reps + Rcore;
+        const U = 1 / Rtotal;
+        const uOk = U <= uMax;
+
+        document.getElementById('st-thermal-out').innerHTML = `
+          <div class="flex justify-between"><span>مقاومت حرارتی کل R_total:</span><strong class="tabular-nums">${Rtotal.toFixed(2)} m²·K/W</strong></div>
+          <div class="flex justify-between"><span>ضریب انتقال حرارتی U:</span><strong class="tabular-nums ${uOk ? 'text-emerald-700' : 'text-red-600'}">${U.toFixed(3)} W/m²·K</strong></div>
+          <div class="flex justify-between"><span>وضعیت نسبت به سقف مجاز:</span><strong class="${uOk ? 'text-emerald-700' : 'text-red-600'}">${uOk ? 'تایید مقدماتی (≤ مجاز)' : 'نیازمند افزایش عایق'}</strong></div>
+          <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden mt-2">
+            <div class="h-full ${uOk ? 'bg-emerald-600' : 'bg-red-500'} rounded-full" style="width:${Math.min(100, (U / uMax) * 100)}%"></div>
+          </div>
+        `;
+      }
+
+      function calcRoofEps() {
+        const area = parseNum(document.getElementById('rf-area').value, 120);
+        const axisM = parseNum(document.getElementById('rf-axis').value, 50) / 100;
+        const hM = parseNum(document.getElementById('rf-height').value, 25) / 100;
+        const topM = parseNum(document.getElementById('rf-topping').value, 5) / 100;
+        const waste = 1 + parseNum(document.getElementById('rf-waste').value, 5) / 100;
+
+        // Standard 2m block covers (axisM * 2) m²
+        const blocks = Math.ceil((area / (axisM * 2)) * waste);
+        const concreteM3 = area * (topM + hM * 0.22) * waste;
+        const rebarKg = area * 3.5;
+
+        document.getElementById('rf-out-blocks').textContent = `${fmtNum(blocks)} عدد`;
+        document.getElementById('rf-out-concrete').textContent = `${fmtNum(concreteM3, 1)} m³`;
+        document.getElementById('rf-out-rebar').textContent = `${fmtNum(rebarKg, 0)} kg`;
+      }
+
+      /* -------- Full Re-render -------- */
+      function renderAll() {
+        applyThemeAndBindings();
+        renderSpecsDiagram();
+        renderProducts();
+        renderBenefits();
+        renderHistory();
+        renderArticles();
+        renderProjects();
+        renderFaqs();
+        initCalcRatesFromState();
+        calcWallEstimation();
+        calcStructuralChecks();
+        calcRoofEps();
+      }
+
+      /* -------- Global Modals & CMS -------- */
+      window.openArticleModal = function (id) {
+        const a = (state.articles || []).find(x => x.id === id);
+        if (!a) return;
+        document.getElementById('am-cat').textContent = a.category;
+        document.getElementById('am-title').textContent = a.title;
+        document.getElementById('am-date').textContent = a.date;
+        document.getElementById('am-content').textContent = a.content;
+        const img = document.getElementById('am-img');
+        if (a.image) { img.src = a.image; img.classList.remove('hidden'); } else { img.classList.add('hidden'); }
+        document.getElementById('article-modal').classList.remove('hidden');
+      };
+
+      window.openCmsModal = function () {
+        document.getElementById('cms-modal').classList.remove('hidden');
+        document.getElementById('cms-login-view').classList.remove('hidden');
+        document.getElementById('cms-dashboard-view').classList.add('hidden');
+        document.getElementById('cms-pin-input').value = '';
+        document.getElementById('cms-login-error').classList.add('hidden');
+      };
+
+      function populateCmsForms() {
+        const s = state.settings;
+        ['brandName','brandSub','slogan','heroTitle','heroDesc','address','phone','telegram','primaryColor','adminPin','googleScriptUrl'].forEach(k => {
+          const el = document.getElementById(`set-${k}`);
+          if (el) el.value = s[k] || '';
+        });
+
+        ['blockPrice','concretePriceM3','rebarPriceKg','laborPriceM2'].forEach(k => {
+          document.getElementById(`rt-${k}`).value = state.rates[k] || 0;
+        });
+        ['lengthCm','heightCm','epsThickCm','tiesTotal'].forEach(k => {
+          document.getElementById(`sp-${k}`).value = state.specs[k] || 0;
+        });
+
+        renderCmsLists();
+      }
+
+      function renderCmsLists() {
+        document.getElementById('cms-benefits-list').innerHTML = (state.benefits || []).map((b, i) => `
+          <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs">
+            <div><strong>${escapeHtml(b.title)}</strong> <span class="text-slate-500">— ${escapeHtml(b.desc).slice(0,50)}...</span></div>
+            <button type="button" onclick="deleteItem('benefits', ${i})" class="text-red-600 font-bold hover:underline shrink-0">حذف</button>
+          </div>
+        `).join('');
+
+        document.getElementById('cms-history-list').innerHTML = (state.history || []).map((h, i) => `
+          <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs">
+            <div><span class="font-bold brand-text">[${h.scope === 'iran' ? 'ایران' : 'جهان'}]</span> <strong>${escapeHtml(h.title)}</strong> (${escapeHtml(h.period)})</div>
+            <button type="button" onclick="deleteItem('history', ${i})" class="text-red-600 font-bold hover:underline shrink-0">حذف</button>
+          </div>
+        `).join('');
+
+        document.getElementById('cms-products-list').innerHTML = (state.products || []).map((p, i) => `
+          <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs">
+            <div><strong>${escapeHtml(p.name)}</strong> (${escapeHtml(p.category)})</div>
+            <button type="button" onclick="deleteItem('products', ${i})" class="text-red-600 font-bold hover:underline shrink-0">حذف</button>
+          </div>
+        `).join('');
+
+        document.getElementById('cms-articles-list').innerHTML = (state.articles || []).map((a, i) => `
+          <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs">
+            <div><strong>${escapeHtml(a.title)}</strong> <span class="text-slate-500">(${escapeHtml(a.date)})</span></div>
+            <button type="button" onclick="deleteItem('articles', ${i})" class="text-red-600 font-bold hover:underline shrink-0">حذف</button>
+          </div>
+        `).join('');
+
+        document.getElementById('cms-projects-list').innerHTML = (state.projects || []).map((p, i) => `
+          <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs">
+            <div><strong>${escapeHtml(p.title)}</strong> (${escapeHtml(p.location)})</div>
+            <button type="button" onclick="deleteItem('projects', ${i})" class="text-red-600 font-bold hover:underline shrink-0">حذف</button>
+          </div>
+        `).join('');
+
+        document.getElementById('cms-faqs-list').innerHTML = (state.faqs || []).map((f, i) => `
+          <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs">
+            <div><strong>${escapeHtml(f.q)}</strong></div>
+            <button type="button" onclick="deleteItem('faqs', ${i})" class="text-red-600 font-bold hover:underline shrink-0">حذف</button>
+          </div>
+        `).join('');
+
+        const inq = state.inquiries || [];
+        document.getElementById('cms-inquiries-list').innerHTML = inq.length === 0
+          ? '<div class="text-xs text-slate-500">هنوز درخواستی ثبت نشده است.</div>'
+          : inq.map((item, i) => `
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs space-y-1">
+              <div class="flex justify-between font-bold"><span>${escapeHtml(item.name)} — ${escapeHtml(item.phone)}</span><button type="button" onclick="deleteItem('inquiries', ${i})" class="text-red-600">حذف</button></div>
+              <div class="text-slate-600">شهر: ${escapeHtml(item.city)} | متراژ: ${escapeHtml(item.area)} m² | ${escapeHtml(item.date)}</div>
+              <div class="text-slate-700">${escapeHtml(item.desc)}</div>
+            </div>
+          `).join('');
+      }
+
+      window.deleteItem = function (key, idx) {
+        if (!Array.isArray(state[key])) return;
+        state[key].splice(idx, 1);
+        persistState();
+        renderAll();
+        renderCmsLists();
+        showToast('آیتم حذف شد.');
+      };
+
+      window.addBenefitPrompt = function () {
+        const title = prompt('عنوان مزیت جدید:');
+        if (!title) return;
+        const desc = prompt('توضیح کوتاه مزیت:') || '';
+        state.benefits.push({ id: 'b' + Date.now(), icon: 'shield', title, desc });
+        persistState(); renderAll(); renderCmsLists(); showToast('مزیت جدید اضافه شد.');
+      };
+
+      window.addHistoryPrompt = function () {
+        const scope = prompt('محدوده (world یا iran):', 'iran') === 'world' ? 'world' : 'iran';
+        const period = prompt('بازه یا عنوان زمانی:', 'توسعه جدید') || '';
+        const title = prompt('عنوان رویداد:');
+        if (!title) return;
+        const desc = prompt('توضیح رویداد:') || '';
+        state.history.push({ id: 'h' + Date.now(), scope, period, title, desc });
+        persistState(); renderAll(); renderCmsLists(); showToast('رویداد تاریخچه اضافه شد.');
+      };
+
+      window.addProductPrompt = function () {
+        const name = prompt('نام محصول جدید:');
+        if (!name) return;
+        const category = prompt('دسته‌بندی:', 'قالب ICF') || '';
+        const priceText = prompt('متن قیمت / وضعیت:', 'استعلام روز کارخانه') || '';
+        const desc = prompt('توضیحات محصول:') || '';
+        state.products.push({ id: 'p' + Date.now(), name, category, priceText, desc, features: ['تولید کارخانه پایار لرستان'] });
+        persistState(); renderAll(); renderCmsLists(); showToast('محصول اضافه شد.');
+      };
+
+      window.addArticlePrompt = function () {
+        const title = prompt('عنوان مقاله جدید:');
+        if (!title) return;
+        const category = prompt('دسته‌بندی:', 'آموزش مهندسی') || '';
+        const summary = prompt('خلاصه کوتاه:') || '';
+        const content = prompt('متن کامل مقاله:') || summary;
+        const date = new Date().toLocaleDateString('fa-IR');
+        state.articles.unshift({ id: 'a' + Date.now(), category, date, title, summary, content, image: '' });
+        persistState(); renderAll(); renderCmsLists(); showToast('مقاله جدید اضافه شد.');
+      };
+
+      window.addProjectPrompt = function () {
+        const title = prompt('عنوان پروژه:');
+        if (!title) return;
+        const location = prompt('موقعیت پروژه:', 'لرستان، کوهدشت') || '';
+        const area = prompt('متراژ:', '۲۰۰ مترمربع') || '';
+        const desc = prompt('توضیحات پروژه:') || '';
+        state.projects.push({ id: 'pr' + Date.now(), title, category: 'پروژه اجرایی', location, area, desc, image: '' });
+        persistState(); renderAll(); renderCmsLists(); showToast('پروژه اضافه شد.');
+      };
+
+      window.addFaqPrompt = function () {
+        const q = prompt('متن سوال متداول:');
+        if (!q) return;
+        const a = prompt('پاسخ سوال:') || '';
+        state.faqs.push({ id: 'f' + Date.now(), q, a });
+        persistState(); renderAll(); renderCmsLists(); showToast('سوال جدید اضافه شد.');
+      };
+
+      /* -------- Export Ready-to-Publish HTML & JSON -------- */
+      window.exportPublishHtml = function () {
+        const clone = document.documentElement.cloneNode(true);
+        // Ensure modals are closed in exported file
+        const cmsModal = clone.querySelector('#cms-modal');
+        if (cmsModal) cmsModal.classList.add('hidden');
+        const artModal = clone.querySelector('#article-modal');
+        if (artModal) artModal.classList.add('hidden');
+        // Inject updated JSON safely
+        const dataScript = clone.querySelector('#embedded-site-data');
+        if (dataScript) {
+          dataScript.textContent = JSON.stringify(state, null, 2).replace(/<\//g, '<\\/');
+        }
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'index.html';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('فایل index.html آماده انتشار دانلود شد!');
+      };
+
+      window.exportJsonBackup = function () {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'payar-icf-backup.json';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('فایل پشتیبان JSON دانلود شد.');
+      };
+
+      window.resetToDefaults = function () {
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        state = safeGetEmbedded();
+        renderAll();
+        populateCmsForms();
+        showToast('تنظیمات به حالت پیش‌فرض کارخانه بازگردانی شد.');
+      };
+
+      /* -------- Event Listeners -------- */
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(a => a.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+      }));
+
+      document.getElementById('btn-core-15').addEventListener('click', () => { currentCoreCm = 15; renderSpecsDiagram(); });
+      document.getElementById('btn-core-20').addEventListener('click', () => { currentCoreCm = 20; renderSpecsDiagram(); });
+
+      document.querySelectorAll('.hist-filter-btn').forEach(btn => btn.addEventListener('click', () => {
+        currentHistFilter = btn.getAttribute('data-hist-filter');
+        document.querySelectorAll('.hist-filter-btn').forEach(b => b.className = 'hist-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-white transition');
+        btn.className = 'hist-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold brand-bg text-white transition';
+        renderHistory();
+      }));
+
+      document.querySelectorAll('.calc-tab-btn').forEach(btn => btn.addEventListener('click', () => {
+        const t = btn.getAttribute('data-calc-tab');
+        document.querySelectorAll('.calc-tab-btn').forEach(b => b.className = 'calc-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition');
+        btn.className = 'calc-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold brand-bg text-white shadow-sm transition';
+        document.querySelectorAll('.calc-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById(`calc-panel-${t}`).classList.remove('hidden');
+      }));
+
+      ['est-length','est-height','est-openings','est-core','est-waste','est-rebar','est-rate-block','est-rate-concrete','est-rate-rebar','est-rate-labor'].forEach(id => {
+        document.getElementById(id).addEventListener('input', calcWallEstimation);
+        document.getElementById(id).addEventListener('change', calcWallEstimation);
+      });
+      ['st-fc','st-tc','st-hw','st-k','st-lw','st-fy','st-layers','st-db','st-s','th-eps','th-lambda','th-render','th-umax'].forEach(id => {
+        document.getElementById(id).addEventListener('input', calcStructuralChecks);
+        document.getElementById(id).addEventListener('change', calcStructuralChecks);
+      });
+      ['rf-area','rf-axis','rf-height','rf-topping','rf-waste'].forEach(id => {
+        document.getElementById(id).addEventListener('input', calcRoofEps);
+        document.getElementById(id).addEventListener('change', calcRoofEps);
+      });
+
+      // Contact form
+      function buildContactMessage() {
+        return `درخواست مشاوره آی‌سی‌اف پایار لرستان:\nنام: ${document.getElementById('cf-name').value || '-'}\nشماره تماس: ${document.getElementById('cf-phone').value || '-'}\nشهر/پروژه: ${document.getElementById('cf-city').value || '-'}\nمتراژ تقریبی: ${document.getElementById('cf-area').value || '-'} مترمربع\nتوضیحات: ${document.getElementById('cf-desc').value || '-'}`;
+      }
+      document.getElementById('contact-form').addEventListener('submit', e => {
+        e.preventDefault();
+        state.inquiries = state.inquiries || [];
+        state.inquiries.unshift({
+          name: document.getElementById('cf-name').value,
+          phone: document.getElementById('cf-phone').value,
+          city: document.getElementById('cf-city').value,
+          area: document.getElementById('cf-area').value,
+          desc: document.getElementById('cf-desc').value,
+          date: new Date().toLocaleDateString('fa-IR')
+        });
+        persistState();
+        showToast('درخواست شما با موفقیت ثبت شد.');
+        e.target.reset();
+      });
+      document.getElementById('cf-copy-btn').addEventListener('click', () => copyText(buildContactMessage()));
+      document.getElementById('cf-tg-btn').addEventListener('click', () => {
+        const tg = (state.settings.telegram || 'payar_icf').replace(/^@/, '');
+        window.open(`https://t.me/${tg}?text=${encodeURIComponent(buildContactMessage())}`, '_blank', 'noopener');
+      });
+
+      // Modals
+      document.getElementById('am-close').addEventListener('click', () => document.getElementById('article-modal').classList.add('hidden'));
+      document.getElementById('open-cms-btn').addEventListener('click', window.openCmsModal);
+      document.querySelectorAll('.cms-close-btn').forEach(b => b.addEventListener('click', () => document.getElementById('cms-modal').classList.add('hidden')));
+
+      document.getElementById('cms-login-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const pin = document.getElementById('cms-pin-input').value.trim();
+        if (pin === String(state.settings.adminPin || '1234')) {
+          document.getElementById('cms-login-view').classList.add('hidden');
+          document.getElementById('cms-dashboard-view').classList.remove('hidden');
+          populateCmsForms();
+        } else {
+          document.getElementById('cms-login-error').classList.remove('hidden');
+        }
+      });
+
+      document.querySelectorAll('.cms-tab-btn').forEach(btn => btn.addEventListener('click', () => {
+        const tab = btn.getAttribute('data-cms-tab');
+        document.querySelectorAll('.cms-tab-btn').forEach(b => {
+          if (b.getAttribute('data-cms-tab') === 'export') b.className = 'cms-tab-btn px-3 py-2 rounded-lg bg-amber-100 text-amber-900 whitespace-nowrap';
+          else b.className = 'cms-tab-btn px-3 py-2 rounded-lg bg-slate-100 text-slate-700 whitespace-nowrap';
+        });
+        btn.className = 'cms-tab-btn px-3 py-2 rounded-lg brand-bg text-white whitespace-nowrap';
+        document.querySelectorAll('.cms-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById(`cms-tab-${tab}`).classList.remove('hidden');
+      }));
+
+      document.getElementById('save-settings-btn').addEventListener('click', () => {
+        ['brandName','brandSub','slogan','heroTitle','heroDesc','address','phone','telegram','primaryColor','adminPin','googleScriptUrl'].forEach(k => {
+          state.settings[k] = document.getElementById(`set-${k}`).value;
+        });
+        persistState(); renderAll(); showToast('تنظیمات برند ذخیره و اعمال شد.');
+      });
+
+      document.getElementById('save-rates-btn').addEventListener('click', () => {
+        ['blockPrice','concretePriceM3','rebarPriceKg','laborPriceM2'].forEach(k => {
+          state.rates[k] = parseNum(document.getElementById(`rt-${k}`).value, 0);
+        });
+        ['lengthCm','heightCm','epsThickCm','tiesTotal'].forEach(k => {
+          state.specs[k] = parseNum(document.getElementById(`sp-${k}`).value, 0);
+        });
+        state.specs.areaM2 = Number(((state.specs.lengthCm * state.specs.heightCm) / 10000).toFixed(2));
+        persistState(); renderAll(); showToast('نرخ‌ها و مشخصات فنی به‌روزرسانی شد.');
+      });
+
+      document.getElementById('import-json-input').addEventListener('change', e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = ev => {
+          try {
+            state = JSON.parse(ev.target.result);
+            persistState(); renderAll(); populateCmsForms();
+            showToast('اطلاعات از فایل JSON با موفقیت بازیابی شد.');
+          } catch (err) {
+            showToast('فایل JSON نامعتبر است.');
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      // Boot
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
